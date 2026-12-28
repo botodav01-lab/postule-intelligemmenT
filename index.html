@@ -1,1 +1,160 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Postule Intelligemment</title><style> *{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#191919;font:16px system-ui,sans-serif}header{background:#111;color:#fff;padding:28px max(5%,calc((100% - 1050px)/2));border-bottom:5px solid #d4a017}h1{margin:0;color:#e8b62c;font-size:clamp(28px,5vw,48px)}header p{margin:8px 0}main{max-width:1050px;margin:auto;padding:24px 16px}input,select,button{font:inherit;padding:12px;border:1px solid #aaa;border-radius:8px}input{flex:1;min-width:180px} .filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}article{background:white;border:1px solid #ddd;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:9px}h2,h3,p{margin:0}h3{font-size:21px}small{color:#555}a{color:#694b00}a.apply{background:#111;color:#fff;text-decoration:none;padding:12px;border-radius:8px;text-align:center;margin-top:auto}details{margin:8px 0}summary{cursor:pointer;font-weight:600}footer{padding:24px;text-align:center;color:#555} .tag{color:#745600;font-weight:700;font-size:13px}</style><header><h1>Postule Intelligemment</h1><p>Les opportunités professionnelles en RDC, au même endroit.</p></header><main><h2>Offres d’emploi et stages</h2><p>Consultez les conditions et postulez directement auprès du recruteur.</p><div class="filters"><input id="q" placeholder="Rechercher un poste, une entreprise…" aria-label="Recherche"><select id="city" aria-label="Ville"><option value="">Toutes les villes</option></select><select id="type" aria-label="Type"><option value="">Tous les types</option><option>Emploi</option><option>Stage</option><option>Consultance</option></select></div><p id="count" aria-live="polite"></p><div class="grid" id="jobs"></div></main><footer>Postule Intelligemment · Vérifiez toujours les conditions sur le site du recruteur. Ne payez jamais pour une promesse d’embauche.</footer><script src="offres.js"></script><script>const $=id=>document.getElementById(id);const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Kinshasa',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Kinshasa',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const part=t=>parts.find(x=>x.type===t).value;const date=`${part('year')}-${part('month')}-${part('day')}`;for(const c of [...new Set(OFFRES.map(x=>x.ville))].sort()){let o=document.createElement('option');o.textContent=c;$('city').append(o)}function render(){let list=OFFRES.filter(x=>(!x.limite||x.limite>=date)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));$('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) affichée(s)';for(const x of list){let a=document.createElement('article');function add(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;a.append(e);return e}add('span',x.type+' · '+x.secteur,'tag');add('h3',x.titre);add('p',x.organisme+' — '+x.ville);add('small',x.limite?'Clôture : '+x.limite.split('-').reverse().join('/'):'Clôture : à vérifier');add('p',x.profil);if(x.conseil)add('p','Conseil : '+x.conseil);let link=add('a','Voir l’offre / postuler','apply');link.href=x.url;link.target='_blank';link.rel='noopener noreferrer';$('jobs').append(a)}}['q','city','type'].forEach(id=>$(id).addEventListener('input',render));render();</script></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Offres d'emploi en RDC et conseils pratiques pour préparer une candidature solide.">
+<title>Postule Intelligemment — Offres et conseils de candidature</title>
+<style>
+:root{--ink:#171717;--gold:#d4a017;--paper:#f5f4ef;--muted:#626262;--line:#dedbd2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#111;color:#fff;padding:30px max(5%,calc((100% - 1080px)/2));border-bottom:5px solid var(--gold)}
+h1{margin:0;color:#efc34c;font-size:clamp(28px,5vw,46px);line-height:1.15}
+header p{margin:10px 0 0;max-width:760px;color:#eee}
+main{max-width:1080px;margin:auto;padding:26px 16px 44px}
+.intro{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:18px;margin:18px 0 24px}
+.intro h2{margin:0 0 6px;font-size:21px}
+.intro p{margin:0;color:#444}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 14px}
+input,select,button{font:inherit;padding:12px;border:1px solid #aaa;border-radius:9px}
+input{flex:1;min-width:190px}
+select{background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:14px}
+article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px;display:flex;flex-direction:column;gap:9px;box-shadow:0 2px 8px #00000008}
+h2,h3,p{margin:0}
+h3{font-size:20px;line-height:1.3}
+small,.muted{color:var(--muted)}
+.tag{color:#745600;font-weight:750;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
+.meta{font-size:14px;color:#555}
+button.primary{background:#111;color:white;border:0;cursor:pointer;font-weight:650}
+button.primary:hover{background:#333}
+button.secondary{background:#fff;color:#171717;cursor:pointer}
+.card-action{margin-top:auto;padding-top:8px}
+#count{color:#555;font-size:14px}
+footer{padding:25px 16px;text-align:center;color:#555;font-size:14px}
+dialog{width:min(760px,calc(100% - 24px));max-height:88vh;border:0;border-radius:16px;padding:0;box-shadow:0 18px 70px #0005}
+dialog::backdrop{background:#0009}
+.detail-head{background:#111;color:#fff;padding:22px 22px 18px;border-bottom:4px solid var(--gold)}
+.detail-head h2{font-size:25px;line-height:1.2;color:#f0c34d;margin:8px 0}
+.detail-head p{color:#eee}
+.detail-body{padding:20px 22px}
+.detail-section{padding:15px 0;border-bottom:1px solid var(--line)}
+.detail-section h3{font-size:17px;margin-bottom:7px}
+.detail-section p{color:#393939;white-space:pre-line}
+.detail-section ul{margin:7px 0 0;padding-left:22px}
+.detail-section li{margin:5px 0}
+.notice{background:#fff8df;border:1px solid #ead58b;border-radius:10px;padding:12px;margin:12px 0;color:#4b3a00}
+.detail-actions{display:flex;gap:10px;flex-wrap:wrap;padding:18px 22px 22px;background:#f7f6f1}
+.detail-actions a{display:inline-block;text-decoration:none;text-align:center;border-radius:9px;padding:12px 15px;font-weight:650}
+a.apply{background:#111;color:#fff}
+a.source{border:1px solid #aaa;color:#222;background:#fff}
+.close-row{display:flex;justify-content:flex-end;padding:12px 18px 0}
+.close-row button{padding:7px 12px}
+@media(max-width:560px){.detail-head,.detail-body{padding-left:16px;padding-right:16px}.detail-actions{padding-left:16px;padding-right:16px}.detail-actions a{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<h1>Postule Intelligemment</h1>
+<p>Les opportunités professionnelles en RDC, avec des explications et des conseils concrets pour mieux préparer chaque candidature.</p>
+</header>
+<main>
+<section class="intro">
+<h2>Une offre ne suffit pas. Il faut savoir comment y postuler.</h2>
+<p>Avant de contacter un recruteur, prenez le temps de comprendre le poste, de vérifier les conditions et de préparer un dossier conforme. Chaque fiche vous guide étape par étape. Notre objectif : vous aider à postuler avec méthode, pas seulement à trouver une annonce.</p>
+</section>
+<h2>Offres d'emploi, stages et consultances</h2>
+<div class="filters">
+<input id="q" placeholder="Rechercher un poste, une entreprise…" aria-label="Recherche">
+<select id="city" aria-label="Ville"><option value="">Toutes les villes</option></select>
+<select id="type" aria-label="Type"><option value="">Tous les types</option><option>Emploi</option><option>Stage</option><option>Consultance</option></select>
+</div>
+<p id="count" aria-live="polite"></p>
+<div class="grid" id="jobs"></div>
+</main>
+<footer>Postule Intelligemment · Les conditions officielles sont celles publiées par le recruteur. Vérifiez les informations avant tout envoi. Ne payez jamais pour obtenir un emploi.</footer>
+<dialog id="detail" aria-labelledby="detail-title">
+<div class="close-row"><button class="secondary" id="close" type="button" aria-label="Fermer la fiche">Fermer ✕</button></div>
+<div class="detail-head"><span class="tag" id="d-tag"></span><h2 id="detail-title"></h2><p id="d-org"></p><p id="d-deadline"></p></div>
+<div class="detail-body" id="detail-body"></div>
+<div class="detail-actions" id="detail-actions"></div>
+</dialog>
+<script src="offres.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Kinshasa',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+const part=t=>parts.find(x=>x.type===t).value;
+const date=part('year')+'-'+part('month')+'-'+part('day');
+for(const c of [...new Set(OFFRES.map(x=>x.ville).filter(Boolean))].sort()){
+ const o=document.createElement('option');o.value=c;o.textContent=c;$('city').append(o);
+}
+function textNode(tag,txt,cls){const e=document.createElement(tag);e.textContent=txt||'';if(cls)e.className=cls;return e;}
+function makeLink(label,url,cls){if(!url)return null;const a=textNode('a',label,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function render(){
+ const list=OFFRES.filter(x=>(!x.limite||x.limite>=date)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));
+ $('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) affichée(s)';
+ for(const x of list){
+  const a=document.createElement('article');
+  a.append(textNode('span',x.type+' · '+x.secteur,'tag'));
+  a.append(textNode('h3',x.titre));
+  a.append(textNode('p',(x.organisme||'Organisme à confirmer')+' — '+(x.ville||'Lieu à confirmer')));
+  a.append(textNode('small',x.limite?'Date limite : '+x.limite.split('-').reverse().join('/'):'Date limite : à vérifier','meta'));
+  a.append(textNode('p',x.accroche||x.profil||'Ouvrez la fiche pour découvrir les informations disponibles et les points à vérifier.'));
+  const action=document.createElement('div');action.className='card-action';
+  const b=textNode('button','Lire la fiche et préparer ma candidature','primary');b.type='button';b.addEventListener('click',()=>openDetail(x));action.append(b);a.append(action);
+  $('jobs').append(a);
+ }
+}
+function addSection(title,content){
+ const section=document.createElement('section');section.className='detail-section';section.append(textNode('h3',title));
+ if(Array.isArray(content)&&content.length){
+  const ul=document.createElement('ul');content.forEach(item=>ul.append(textNode('li',item)));section.append(ul);
+ }else if(typeof content==='string'&&content.trim()){
+  section.append(textNode('p',content));
+ }else{
+  section.append(textNode('p','Information non précisée dans les éléments de l’annonce que nous avons reçus. Consultez l’annonce officielle ou demandez confirmation au recruteur.'));
+ }
+ $('detail-body').append(section);
+}
+function openDetail(x){
+ $('d-tag').textContent=(x.type||'Offre')+' · '+(x.secteur||'Secteur à préciser');
+ $('detail-title').textContent=x.titre||'Poste à préciser';
+ $('d-org').textContent=(x.organisme||'Organisme à confirmer')+' — '+(x.ville||'Lieu à confirmer');
+ $('d-deadline').textContent=x.limite?'Date limite annoncée : '+x.limite.split('-').reverse().join('/'):'Date limite non précisée — à vérifier auprès du recruteur.';
+ $('detail-body').replaceChildren();
+ const intro=x.description||x.profil||'La description détaillée du poste doit être confirmée à partir de l’annonce officielle.';
+ addSection('1. Présentation du poste',intro);
+ addSection('2. Missions et responsabilités',x.missions);
+ addSection('3. Conditions et critères d’admissibilité',x.conditions);
+ addSection('4. Profil recherché et compétences',x.profilDetail||x.exigences);
+ addSection('5. Documents à préparer',x.documents);
+ addSection('6. Comment préparer votre candidature',x.preparation||x.conseil);
+ addSection('7. Étapes pour postuler',x.etapes);
+ const method=x.modeCandidature||'lien';
+ let contact='';
+ if(method==='email')contact=x.email?'Envoyer le dossier à : '+x.email:'Adresse e-mail de candidature non renseignée.';
+ else if(method==='telephone')contact=x.telephone?'Contacter le recruteur au : '+x.telephone:'Numéro de téléphone non renseigné.';
+ else if(method==='whatsapp')contact=x.telephone?'Contacter le recruteur sur WhatsApp au : '+x.telephone:'Numéro WhatsApp non renseigné.';
+ else if(method==='physique')contact=x.adresseDepot?'Dépôt physique : '+x.adresseDepot:'Adresse de dépôt non renseignée.';
+ else contact='La candidature se fait via le lien officiel indiqué ci-dessous, si celui-ci est bien le lien de candidature.';
+ addSection('8. Modalité et coordonnées de candidature',contact+(x.objetEmail?'\nObjet conseillé de l’e-mail : '+x.objetEmail:'')+(x.instructions?'\nConsignes du recruteur : '+x.instructions:''));
+ const actions=$('detail-actions');actions.replaceChildren();
+ let applyUrl=x.urlCandidature||x.url||'';
+ let label='Accéder au site officiel / à l’annonce';
+ if(method==='email'&&x.email){applyUrl='mailto:'+x.email+(x.objetEmail?'?subject='+encodeURIComponent(x.objetEmail):'');label='Préparer un e-mail au recruteur';}
+ if((method==='telephone'||method==='whatsapp')&&x.telephone){applyUrl=method==='whatsapp'?(x.lienCandidature||'https://wa.me/'+x.telephone.replace(/[^0-9]/g,'')):'tel:'+x.telephone;label=method==='whatsapp'?'Contacter sur WhatsApp':'Appeler le recruteur';}
+ if(method==='physique'&&x.adresseDepot){const p=document.createElement('p');p.textContent='Adresse de dépôt : '+x.adresseDepot;actions.append(p);}
+ const apply=makeLink(label,applyUrl,'apply');if(apply)actions.append(apply);
+ const source=makeLink('Consulter l’annonce source',x.sourceUrl||x.url,'source');if(source)actions.append(source);
+ if(!applyUrl&&!x.adresseDepot){const n=textNode('p','Les coordonnées de candidature ne sont pas encore renseignées. Ne transmettez aucun document avant d’avoir vérifié le canal officiel.');actions.append(n);}
+ $('detail').showModal();
+}
+$('close').addEventListener('click',()=>$('detail').close());
+$('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close();});
+['q','city','type'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script>
+</body>
+</html>
