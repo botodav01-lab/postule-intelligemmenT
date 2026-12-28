@@ -68,7 +68,7 @@ a.source{border:1px solid #aaa;color:#222;background:#fff}
 <div class="filters">
 <input id="q" placeholder="Rechercher un poste, une entreprise…" aria-label="Recherche">
 <select id="city" aria-label="Ville"><option value="">Toutes les villes</option></select>
-<select id="type" aria-label="Type"><option value="">Tous les types</option><option>Emploi</option><option>Stage</option><option>Consultance</option></select>
+<select id="type" aria-label="Type"><option value="">Tous les types</option><option>Emploi</option><option>Stage</option><option>Consultance</option><option>Engagement</option><option>Vivier</option></select>
 </div>
 <p id="count" aria-live="polite"></p>
 <div class="grid" id="jobs"></div>
@@ -84,23 +84,35 @@ a.source{border:1px solid #aaa;color:#222;background:#fff}
 <script>
 const $=id=>document.getElementById(id);
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Kinshasa',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Kinshasa',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
 const part=t=>parts.find(x=>x.type===t).value;
 const date=part('year')+'-'+part('month')+'-'+part('day');
+const time=part('hour')+':'+part('minute');
+function isOpen(x){
+ if(!x.limite)return true;
+ if(x.limite<date)return false;
+ if(x.limite===date&&x.limiteHeure&&time>=x.limiteHeure)return false;
+ return true;
+}
+function deadlineLabel(x){
+ if(!x.limite)return 'Date limite : non précisée — à vérifier';
+ const d=x.limite.split('-').reverse().join('/');
+ return 'Date limite : '+d+(x.limiteHeure?' à '+x.limiteHeure:'')+(x.limiteHeure?' (heure locale indiquée dans l’annonce)':'');
+}
 for(const c of [...new Set(OFFRES.map(x=>x.ville).filter(Boolean))].sort()){
  const o=document.createElement('option');o.value=c;o.textContent=c;$('city').append(o);
 }
 function textNode(tag,txt,cls){const e=document.createElement(tag);e.textContent=txt||'';if(cls)e.className=cls;return e;}
 function makeLink(label,url,cls){if(!url)return null;const a=textNode('a',label,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
 function render(){
- const list=OFFRES.filter(x=>(!x.limite||x.limite>=date)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));
+ const list=OFFRES.filter(x=>isOpen(x)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));
  $('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) affichée(s)';
  for(const x of list){
   const a=document.createElement('article');
   a.append(textNode('span',x.type+' · '+x.secteur,'tag'));
   a.append(textNode('h3',x.titre));
   a.append(textNode('p',(x.organisme||'Organisme à confirmer')+' — '+(x.ville||'Lieu à confirmer')));
-  a.append(textNode('small',x.limite?'Date limite : '+x.limite.split('-').reverse().join('/'):'Date limite : à vérifier','meta'));
+  a.append(textNode('small',deadlineLabel(x),'meta'));
   a.append(textNode('p',x.accroche||x.profil||'Ouvrez la fiche pour découvrir les informations disponibles et les points à vérifier.'));
   const action=document.createElement('div');action.className='card-action';
   const b=textNode('button','Lire la fiche et préparer ma candidature','primary');b.type='button';b.addEventListener('click',()=>openDetail(x));action.append(b);a.append(action);
@@ -121,8 +133,8 @@ function addSection(title,content){
 function openDetail(x){
  $('d-tag').textContent=(x.type||'Offre')+' · '+(x.secteur||'Secteur à préciser');
  $('detail-title').textContent=x.titre||'Poste à préciser';
- $('d-org').textContent=(x.organisme||'Organisme à confirmer')+' — '+(x.ville||'Lieu à confirmer');
- $('d-deadline').textContent=x.limite?'Date limite annoncée : '+x.limite.split('-').reverse().join('/'):'Date limite non précisée — à vérifier auprès du recruteur.';
+ $('d-org').textContent=(x.organisme||'Organisme à confirmer')+' — '+(x.ville||'Lieu à confirmer')+(x.contrat?' · '+x.contrat:'')+(x.nombrePostes?' · '+x.nombrePostes+' poste(s)':'')+(x.remuneration?' · '+x.remuneration:'');
+ $('d-deadline').textContent=deadlineLabel(x);
  $('detail-body').replaceChildren();
  const intro=x.description||x.profil||'La description détaillée du poste doit être confirmée à partir de l’annonce officielle.';
  addSection('1. Présentation du poste',intro);
@@ -139,11 +151,19 @@ function openDetail(x){
  else if(method==='whatsapp')contact=x.telephone?'Contacter le recruteur sur WhatsApp au : '+x.telephone:'Numéro WhatsApp non renseigné.';
  else if(method==='physique')contact=x.adresseDepot?'Dépôt physique : '+x.adresseDepot:'Adresse de dépôt non renseignée.';
  else contact='La candidature se fait via le lien officiel indiqué ci-dessous, si celui-ci est bien le lien de candidature.';
+ if(x.emailCc)contact+='\nCopie (Cc) : '+x.emailCc;
  addSection('8. Modalité et coordonnées de candidature',contact+(x.objetEmail?'\nObjet conseillé de l’e-mail : '+x.objetEmail:'')+(x.instructions?'\nConsignes du recruteur : '+x.instructions:''));
+ if(x.vigilance)addSection('Point de vigilance',x.vigilance);
  const actions=$('detail-actions');actions.replaceChildren();
  let applyUrl=x.urlCandidature||x.url||'';
  let label='Accéder au site officiel / à l’annonce';
- if(method==='email'&&x.email){applyUrl='mailto:'+x.email+(x.objetEmail?'?subject='+encodeURIComponent(x.objetEmail):'');label='Préparer un e-mail au recruteur';}
+ if(method==='email'&&x.email){
+  const mailParams=[];
+  if(x.objetEmail)mailParams.push('subject='+encodeURIComponent(x.objetEmail));
+  if(x.emailCc)mailParams.push('cc='+encodeURIComponent(x.emailCc));
+  applyUrl='mailto:'+x.email+(mailParams.length?'?'+mailParams.join('&'):'');
+  label='Préparer un e-mail au recruteur';
+ }
  if((method==='telephone'||method==='whatsapp')&&x.telephone){applyUrl=method==='whatsapp'?(x.lienCandidature||'https://wa.me/'+x.telephone.replace(/[^0-9]/g,'')):'tel:'+x.telephone;label=method==='whatsapp'?'Contacter sur WhatsApp':'Appeler le recruteur';}
  if(method==='physique'&&x.adresseDepot){const p=document.createElement('p');p.textContent='Adresse de dépôt : '+x.adresseDepot;actions.append(p);}
  const apply=makeLink(label,applyUrl,'apply');if(apply)actions.append(apply);
