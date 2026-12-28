@@ -824,7 +824,7 @@ const OFFRES = [
     "objetEmail": "Candidature – Chauffeur",
     "url": "https://www.facebook.com/share/1K25oBhzz9/",
     "sourceUrl": "https://www.facebook.com/share/1K25oBhzz9/",
-    "instructions": "Le nombre de postes et les catégories de permis acceptées ne sont pas indiqués dans le résumé. Contact relayé : +243 969 724 588."
+    "instructions": "Le nombre de postes et les catégories de permis acceptées ne sont pas indiqués dans le résumé."
   },
   {
     "titre": "Chargé(e) des Ressources Humaines",
@@ -865,7 +865,7 @@ const OFFRES = [
     "objetEmail": "Candidature – Chargé(e) des Ressources Humaines",
     "url": "https://www.facebook.com/share/1D1Ez3ZTXT/",
     "sourceUrl": "https://www.facebook.com/share/1D1Ez3ZTXT/",
-    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com. Contact relayé : +243 969 724 588."
+    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com."
   },
   {
     "titre": "Chauffeur A1",
