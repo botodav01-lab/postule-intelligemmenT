@@ -64,7 +64,7 @@ a.source{border:1px solid #aaa;color:#222;background:#fff}
 <h2>Une offre ne suffit pas. Il faut savoir comment y postuler.</h2>
 <p>Avant de contacter un recruteur, prenez le temps de comprendre le poste, de vérifier les conditions et de préparer un dossier conforme. Chaque fiche vous guide étape par étape. Notre objectif : vous aider à postuler avec méthode, pas seulement à trouver une annonce.</p>
 </section>
-<h2>Offres d'emploi, stages et consultances</h2>
+<h2>Offres d'emploi, stages, consultances et engagements</h2>
 <div class="filters">
 <input id="q" placeholder="Rechercher un poste, une entreprise…" aria-label="Recherche">
 <select id="city" aria-label="Ville"><option value="">Toutes les villes</option></select>
@@ -106,6 +106,11 @@ function textNode(tag,txt,cls){const e=document.createElement(tag);e.textContent
 function makeLink(label,url,cls){if(!url)return null;const a=textNode('a',label,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
 function render(){
  const list=OFFRES.filter(x=>isOpen(x)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));
+ list.sort((a,b)=>{
+  const da=a.limite||'9999-12-31', db=b.limite||'9999-12-31';
+  if(da!==db)return da.localeCompare(db);
+  return (a.limiteHeure||'23:59').localeCompare(b.limiteHeure||'23:59');
+ });
  $('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) affichée(s)';
  for(const x of list){
   const a=document.createElement('article');
