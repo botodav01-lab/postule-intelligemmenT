@@ -1397,6 +1397,9 @@ const OFFRES = [
     "type": "Emploi",
     "secteur": "Génie civil et infrastructures",
     "limite": "2026-12-30",
+    "limiteHeure": "04:59",
+    "limiteFuseau": "a-confirmer",
+    "limiteNote": "Le portail affiche 04:59 AM ; le fuseau horaire exact est à confirmer.",
     "accroche": "NPSA-7, contrat d’un an. Suivi technique de travaux d’infrastructures dans les provinces concernées.",
     "description": "Le PNUD recrute un(e) Ingénieur(e) associé(e) en génie civil pour appuyer le suivi des infrastructures dans le cadre du PDL-145T. Les lieux mentionnés sont Kisangani et Kalemie.",
     "missions": [
