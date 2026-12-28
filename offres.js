@@ -746,7 +746,7 @@ const OFFRES = [
     "objetEmail": "Candidature – Comptable",
     "url": "https://www.facebook.com/share/1Fbn5wfY1r/",
     "sourceUrl": "https://www.facebook.com/share/1Fbn5wfY1r/",
-    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com. Le numéro de contact relayé dans une annonce de recrutement est +243 969 724 588. Ne transmets que les pièces demandées."
+    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com. Ne transmets que les pièces demandées."
   },
   {
     "titre": "Informaticien(ne)",
@@ -785,7 +785,7 @@ const OFFRES = [
     "objetEmail": "Candidature – Informaticien",
     "url": "https://www.facebook.com/share/19G1xSApbX/",
     "sourceUrl": "https://www.facebook.com/share/19G1xSApbX/",
-    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com. Contact relayé : +243 969 724 588. Vérifie les exigences complémentaires auprès de l’employeur."
+    "instructions": "Les deux adresses communiquées sont recrutement.akya@akyacongo.com et akyacongo@gmail.com. Vérifie les exigences complémentaires auprès de l’employeur."
   },
   {
     "titre": "Chauffeurs",
