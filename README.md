@@ -1,6 +1,6 @@
 # Postule Intelligemment
 
-Plateforme statique de diffusion des offres d'emploi, stages et consultances en RDC. Chaque annonce possède une fiche détaillée qui aide le candidat à comprendre le poste, vérifier les conditions et préparer son dossier avant de quitter le site pour postuler.
+Plateforme statique de diffusion et d'explication des offres d'emploi, stages, consultances, engagements et viviers professionnels en RDC. Chaque fiche aide le candidat à comprendre le poste, vérifier les conditions et préparer son dossier avant de quitter le site pour postuler.
 
 ## Déploiement
 
@@ -8,31 +8,33 @@ Le dépôt est relié à Vercel. Chaque commit sur la branche `main` déclenche 
 
 ## Mise à jour des offres
 
-Modifier `offres.js` : ajouter les nouvelles annonces au début du tableau `OFFRES`, puis enregistrer le commit. Les offres dont la date limite est passée sont masquées automatiquement selon la date de Kinshasa.
+Modifier `offres.js` : ajouter les annonces au début du tableau `OFFRES`, avec les plus urgentes en premier. Les offres dont la date limite est passée sont masquées automatiquement selon la date et l'heure de Kinshasa. Les heures de clôture explicites sont prises en compte.
 
 ### Champs de base
 
-- `titre`, `organisme`, `ville`, `type` (Emploi, Stage ou Consultance), `secteur`
+- `titre`, `organisme`, `ville`, `type` (`Emploi`, `Stage`, `Consultance`, `Engagement`, `Vivier`), `secteur`
 - `limite` au format AAAA-MM-JJ ; chaîne vide si inconnue
-- `profil` ou `accroche` pour le résumé visible sur la carte
+- `limiteHeure` au format HH:MM si l'heure est explicitement indiquée
+- `accroche` ou `profil` pour le résumé de la carte
+- `contrat`, `nombrePostes`, `remuneration` si ces informations sont vérifiées
 - `url` : lien de l'annonce ou du portail officiel
-- `conseil` : conseil de préparation court
+- `sourceUrl` : annonce originale pour vérification
 
 ### Champs détaillés pour la fiche candidature
 
-- `description` : présentation complète et fidèle du poste
-- `missions` : tableau de missions et responsabilités
+- `description` : présentation fidèle du poste
+- `missions` : tableau des missions/résponsabilités explicitement publiées
 - `conditions` : tableau des critères et conditions obligatoires
-- `profilDetail` ou `exigences` : qualifications, expérience et compétences attendues
+- `profilDetail` ou `exigences` : qualifications, expérience et compétences
 - `documents` : tableau des pièces à joindre
-- `preparation` : conseils pour adapter le CV, la lettre et le dossier
-- `etapes` : tableau des étapes de candidature
+- `preparation` : conseils pour adapter CV, lettre et dossier
+- `etapes` : étapes de candidature
 - `modeCandidature` : `lien`, `email`, `telephone`, `whatsapp` ou `physique`
-- `email`, `objetEmail`, `telephone`, `lienCandidature`, `adresseDepot`, `instructions`
-- `urlCandidature` : URL exacte du formulaire ou de la page de candidature
-- `sourceUrl` : URL de l'annonce originale pour vérification
+- `email`, `emailCc`, `objetEmail`, `telephone`, `lienCandidature`, `adresseDepot`, `instructions`
+- `urlCandidature` : URL du formulaire ou de la page de candidature
+- `vigilance` : alerte importante (vivier sans garantie, données personnelles, contact à vérifier, incohérence, etc.)
 
-Exemple de structure (remplacer les valeurs par les informations vérifiées de chaque annonce) :
+### Exemple
 
 ```js
 {
@@ -42,29 +44,36 @@ Exemple de structure (remplacer les valeurs par les informations vérifiées de 
   type: "Emploi",
   secteur: "Administration",
   limite: "2027-01-15",
+  limiteHeure: "12:00",
   accroche: "Appui administratif et organisationnel.",
-  description: "Résumé fidèle du poste tel que décrit dans l'annonce.",
-  missions: ["Mission confirmée 1", "Mission confirmée 2"],
-  conditions: ["Condition confirmée 1", "Condition confirmée 2"],
-  profilDetail: "Diplôme, expérience et compétences réellement demandés.",
-  documents: ["CV", "Lettre de motivation", "Autres pièces explicitement demandées"],
-  preparation: "Conseils pratiques pour préparer un dossier conforme.",
+  description: "Résumé fidèle de l'annonce.",
+  missions: ["Mission confirmée"],
+  conditions: ["Condition confirmée"],
+  profilDetail: "Diplôme, expérience et compétences annoncés.",
+  documents: ["CV", "Lettre de motivation"],
+  preparation: "Conseils pratiques distincts des exigences.",
   etapes: ["Étape 1", "Étape 2"],
   modeCandidature: "email",
   email: "recrutement@exemple.org",
+  emailCc: "copie@exemple.org",
   objetEmail: "Candidature – Assistant administratif",
-  instructions: "Respecter le format et la date limite précisés dans l'annonce.",
+  contrat: "CDI",
+  nombrePostes: 1,
+  remuneration: "Uniquement si publiée",
+  vigilance: "Point à vérifier auprès du recruteur",
   url: "https://exemple.org/offre",
   sourceUrl: "https://exemple.org/offre"
 }
 ```
 
-## Règles éditoriales importantes
+## Règles éditoriales et qualité
 
-1. Ne jamais inventer les missions, diplômes, années d'expérience, salaires, pièces exigées, coordonnées ou délais.
-2. Distinguer clairement les exigences du recruteur et nos conseils de préparation.
-3. Si une information manque, le site l'indique comme non précisée et renvoie vers l'annonce source ou une confirmation du recruteur.
-4. Pour les candidatures par e-mail, indiquer l'adresse et l'objet si l'annonce les fournit.
-5. Pour les candidatures par téléphone, WhatsApp ou dépôt physique, renseigner uniquement les coordonnées officielles.
-6. Vérifier les liens et les dates avant chaque publication.
-7. Ne pas enregistrer de données personnelles de candidats sur ce site.
+1. Ne jamais inventer missions, diplômes, années d'expérience, salaires, pièces exigées, coordonnées ou délais.
+2. Distinguer les exigences du recruteur des conseils de préparation de Postule Intelligemment.
+3. Si une information manque, la signaler comme non précisée et orienter vers l'annonce source ou une confirmation du recruteur.
+4. Pour les candidatures par e-mail, renseigner l'adresse, l'objet et la copie uniquement lorsqu'ils sont publiés.
+5. Pour les candidatures par téléphone, WhatsApp ou dépôt physique, utiliser uniquement les coordonnées fournies par une source identifiable.
+6. Vérifier les liens, les dates et les heures avant publication.
+7. Les annonces de constitution de vivier ne garantissent pas une embauche ou une affectation.
+8. Ne pas enregistrer de données personnelles de candidats sur ce site.
+9. Signaler les demandes sensibles de documents d'identité et les coordonnées inhabituelles.
