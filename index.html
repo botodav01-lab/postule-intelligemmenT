@@ -99,6 +99,7 @@ a.source{border:1px solid #aaa;color:#222;background:#fff}
 </div>
 <p id="count" aria-live="polite"></p>
 <div class="grid" id="jobs"></div>
+<button class="secondary" id="more" type="button" style="display:none;width:100%;max-width:320px;margin:18px auto">Afficher plus d’offres</button>
 </main>
 <footer>Postule Intelligemment · Les conditions officielles sont celles publiées par le recruteur. Vérifiez les informations avant tout envoi. Ne payez jamais pour obtenir un emploi.</footer>
 <dialog id="detail" aria-labelledby="detail-title">
@@ -131,6 +132,7 @@ for(const c of [...new Set(OFFRES.map(x=>x.ville).filter(Boolean))].sort()){
 }
 function textNode(tag,txt,cls){const e=document.createElement(tag);e.textContent=txt||'';if(cls)e.className=cls;return e;}
 function makeLink(label,url,cls){if(!url)return null;const a=textNode('a',label,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+let visibleLimit=12;
 function render(){
  const list=OFFRES.filter(x=>isOpen(x)&&(!$('city').value||x.ville===$('city').value)&&(!$('type').value||x.type===$('type').value)&&norm([x.titre,x.organisme,x.ville,x.secteur].join(' ')).includes(norm($('q').value)));
  list.sort((a,b)=>{
@@ -138,8 +140,8 @@ function render(){
   if(da!==db)return da.localeCompare(db);
   return (a.limiteHeure||'23:59').localeCompare(b.limiteHeure||'23:59');
  });
- $('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) affichée(s)';
- for(const x of list){
+ $('jobs').replaceChildren();$('count').textContent=list.length+' offre(s) disponible(s) · '+Math.min(list.length,visibleLimit)+' affichée(s)';
+ for(const x of list.slice(0,visibleLimit)){
   const a=document.createElement('article');
   a.append(textNode('span',x.type+' · '+x.secteur,'tag'));
   a.append(textNode('h3',x.titre));
@@ -150,7 +152,9 @@ function render(){
   const b=textNode('button','Lire la fiche et préparer ma candidature','primary');b.type='button';b.addEventListener('click',()=>openDetail(x));action.append(b);a.append(action);
   $('jobs').append(a);
  }
+ $('more').style.display=list.length>visibleLimit?'block':'none';
 }
+$('more').addEventListener('click',()=>{visibleLimit+=12;render();});
 function addSection(title,content){
  const section=document.createElement('section');section.className='detail-section';section.append(textNode('h3',title));
  if(Array.isArray(content)&&content.length){
@@ -205,8 +209,9 @@ function openDetail(x){
 }
 $('close').addEventListener('click',()=>$('detail').close());
 $('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close();});
-['q','city','type'].forEach(id=>$(id).addEventListener('input',render));
+['q','city','type'].forEach(id=>$(id).addEventListener('input',()=>{visibleLimit=12;render();}));
 render();
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));}
 </script>
 </body>
 </html>
