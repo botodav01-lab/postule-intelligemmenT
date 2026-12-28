@@ -91,13 +91,13 @@ const time=part('hour')+':'+part('minute');
 function isOpen(x){
  if(!x.limite)return true;
  if(x.limite<date)return false;
- if(x.limite===date&&x.limiteHeure&&time>=x.limiteHeure)return false;
+ if(x.limite===date&&x.limiteHeure&&x.limiteFuseau!=='a-confirmer'&&time>=x.limiteHeure)return false;
  return true;
 }
 function deadlineLabel(x){
  if(!x.limite)return 'Date limite : non précisée — à vérifier';
  const d=x.limite.split('-').reverse().join('/');
- return 'Date limite : '+d+(x.limiteHeure?' à '+x.limiteHeure:'')+(x.limiteHeure?' (heure locale indiquée dans l’annonce)':'');
+ return 'Date limite : '+d+(x.limiteHeure?' à '+x.limiteHeure:'')+(x.limiteHeure?(x.limiteFuseau==='a-confirmer'?' (heure du portail ; fuseau à confirmer)':' (heure locale indiquée dans l’annonce)'):'')+(x.limiteNote?' — '+x.limiteNote:'');
 }
 for(const c of [...new Set(OFFRES.map(x=>x.ville).filter(Boolean))].sort()){
  const o=document.createElement('option');o.value=c;o.textContent=c;$('city').append(o);
