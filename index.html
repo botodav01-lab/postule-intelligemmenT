@@ -211,7 +211,7 @@ function openDetail(x){
  if((method==='telephone'||method==='whatsapp')&&x.telephone){applyUrl=method==='whatsapp'?(x.lienCandidature||'https://wa.me/'+x.telephone.replace(/[^0-9]/g,'')):'tel:'+x.telephone;label=method==='whatsapp'?'Contacter sur WhatsApp':'Appeler le recruteur';}
  if(method==='physique'&&x.adresseDepot){const p=document.createElement('p');p.textContent='Adresse de dépôt : '+x.adresseDepot;actions.append(p);}
  const apply=makeLink(label,applyUrl,'apply');if(apply)actions.append(apply);
- const source=makeLink('Consulter l’annonce source',x.sourceUrl||x.url,'source');if(source)actions.append(source);
+ const source=makeLink('Consulter l’annonce source',(x.documentPDF&&x.documentPDF.url)||x.sourceUrl||x.url,'source');if(source)actions.append(source);
  if(!applyUrl&&!x.adresseDepot){const n=textNode('p','Les coordonnées de candidature ne sont pas encore renseignées. Ne transmettez aucun document avant d’avoir vérifié le canal officiel.');actions.append(n);}
  $('detail').showModal();
 }
