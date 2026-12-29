@@ -2284,6 +2284,1619 @@ const OFFRES = [
       "nom": "MUMI OPERATEUR D'EXCAVATEURS_0001.pdf",
       "url": "/MUMI%20OPERATEUR%20D'EXCAVATEURS_0001.pdf"
     }
+  },
+  {
+    "titre": "Responsable principal(e) de la protection de l’enfance",
+    "organisme": "Save the Children",
+    "ville": "Bunia",
+    "type": "Emploi",
+    "secteur": "Protection de l’enfance / urgence Ebola",
+    "limite": "2027-01-07",
+    "accroche": "Leadership technique de la protection de l’enfant dans la réponse à Ebola à Bunia. Expérience humanitaire senior exigée.",
+    "description": "Assurer le leadership technique et l’appui direct à des programmes de protection de l’enfant de qualité dans le cadre de la réponse à Ebola à Bunia.",
+    "missions": [
+      "Fournir des orientations techniques quotidiennes et coacher le personnel de protection de l’enfant.",
+      "Renforcer la gestion de cas, la recherche et réunification familiale, la prise en charge alternative et les mécanismes de référencement.",
+      "Veiller à ce que les enfants affectés ou exposés à la violence, aux abus, à l’exploitation, à la négligence et à la séparation familiale reçoivent des services adaptés.",
+      "Renforcer les capacités de l’équipe et la coordination avec les acteurs concernés."
+    ],
+    "conditions": [
+      "Diplôme universitaire en sciences sociales, psychologie, droits humains, développement international ou domaine connexe.",
+      "Au moins 5 ans d’expérience en protection de l’enfance, avec expérience significative en contexte humanitaire ou d’urgence.",
+      "Expérience en gestion de cas et renforcement des capacités des équipes.",
+      "Maîtrise du français; expérience Ebola ou urgence sanitaire constituant un atout."
+    ],
+    "profilDetail": "Poste senior : une expérience de terrain vérifiable en protection de l’enfant, gestion de cas et coordination humanitaire est déterminante.",
+    "documents": [
+      "CV actualisé mettant en évidence les 5 années ou plus d’expérience pertinente.",
+      "Lettre de motivation ciblée.",
+      "Diplômes et attestations d’expérience pertinents, selon les champs du portail de recrutement."
+    ],
+    "preparation": "Détaillez les interventions de protection de l’enfant menées, les dispositifs de gestion de cas supervisés, les équipes encadrées et votre expérience des mécanismes de coordination/CPMS.",
+    "etapes": [
+      "Consulter l’annonce Save the Children et vérifier les critères.",
+      "Préparer le CV et la lettre de motivation en mettant en évidence l’expérience en urgence.",
+      "Soumettre le dossier sur le portail Oracle de Save the Children."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/17651",
+    "urlCandidature": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/17651",
+    "sourceUrl": "https://humanitairehub.com/emploi/responsable-principal-de-la-protection-de-lenfance/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Coordonnateur(trice) de la gestion des awards et de la conformité des donateurs",
+    "organisme": "Save the Children",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Gestion des subventions / conformité bailleurs",
+    "limite": "2027-01-12",
+    "accroche": "Coordination opérationnelle des awards, du suivi des contrats bailleurs et de la qualité des données et rapports.",
+    "description": "Le poste appuie la coordination opérationnelle de la gestion des subventions et partenariats en RDC, en assurant la qualité des données, le respect des échéances et l’application des exigences contractuelles des bailleurs.",
+    "missions": [
+      "Suivre la mise en œuvre des accords et échéances des bailleurs.",
+      "Contrôler la qualité des données et des informations dans les systèmes de suivi.",
+      "Préparer des analyses et recommandations pour la prise de décision.",
+      "Appuyer la coordination des partenaires et sous-subventions, les revues budgétaires et la documentation.",
+      "Contribuer au respect des exigences contractuelles et à la préparation des rapports."
+    ],
+    "conditions": [
+      "Formation universitaire en développement, gestion, finance, administration ou domaine connexe.",
+      "Capacité à analyser des données budgétaires, suivre les échéances et documenter les risques.",
+      "Compétences en coordination, communication, négociation et recommandations.",
+      "Anglais professionnel; français utile/attendu selon le contexte."
+    ],
+    "profilDetail": "Profil de gestion de subventions/awards, conformité des donateurs, suivi de contrats, budget et rapports.",
+    "documents": [
+      "CV détaillé et actualisé.",
+      "Lettre de motivation ciblée.",
+      "Diplômes et attestations d’expérience utiles, selon les pièces demandées par le portail."
+    ],
+    "preparation": "Mettez en avant les bailleurs connus, les types d’accords gérés, les rapports soumis, les outils de suivi et les exemples de contrôle de conformité.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/18507",
+    "urlCandidature": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/18507",
+    "sourceUrl": "https://humanitairehub.com/emploi/coordonnateurtrice-de-la-gestion-des-prix-et-de-la-conformite-des-donateurs/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Responsable logistique",
+    "organisme": "Programme alimentaire mondial (PAM)",
+    "ville": "Goma",
+    "type": "Consultance",
+    "secteur": "Logistique / chaîne d’approvisionnement",
+    "limite": "2027-01-11",
+    "accroche": "Mission internationale de 11 mois pour piloter les opérations logistiques du PAM à Goma.",
+    "description": "Adjoint(e) au responsable de la chaîne d’approvisionnement du bureau de terrain de Goma. Le poste contribue à la planification et à la coordination des opérations logistiques, des entrepôts, des prestataires et de la flotte.",
+    "missions": [
+      "Superviser les opérations logistiques et le personnel du bureau de Goma.",
+      "Planifier l’approvisionnement, les entrepôts, le transport et les opérations connexes.",
+      "Gérer les contrats et prestataires logistiques, le transport et le dédouanement.",
+      "Suivre les indicateurs de performance et produire des rapports.",
+      "Renforcer les capacités du personnel et des partenaires.",
+      "Préparer des plans logistiques d’urgence et de contingence."
+    ],
+    "conditions": [
+      "Diplôme supérieur en logistique, chaîne d’approvisionnement, économie des transports, ingénierie, gestion ou domaine connexe; ou diplôme de premier cycle avec expérience complémentaire.",
+      "Au moins 5 ans d’expérience en logistique et transport humanitaires.",
+      "Expérience en expédition, formalités douanières, approvisionnement, entrepôts et gestion de stocks.",
+      "Maîtrise de Word, Excel, PowerPoint et Access; connaissance des systèmes WINGS, COMET et FMS.",
+      "Français et anglais requis; swahili apprécié."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV détaillé en lien avec la logistique humanitaire.",
+      "Diplômes et preuves d’expérience en transport, douane, approvisionnement et entrepôt.",
+      "Pièces demandées dans le portail PAM; vérifier la liste lors de la soumission."
+    ],
+    "preparation": "Quantifiez les opérations gérées : entrepôts, transport, contrats prestataires, équipes, volumes et systèmes utilisés. Préparez des exemples de gestion logistique d’urgence.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/responsable-logistique/",
+    "urlCandidature": "https://humanitairehub.com/emploi/responsable-logistique/",
+    "sourceUrl": "https://humanitairehub.com/emploi/responsable-logistique/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Consultant international – niveau I, 11 mois renouvelables selon budget"
+  },
+  {
+    "titre": "Superviseur(e) Nutrition",
+    "organisme": "International Rescue Committee (IRC)",
+    "ville": "Beni",
+    "type": "Emploi",
+    "secteur": "Santé / nutrition humanitaire",
+    "limite": "2027-01-05",
+    "accroche": "Supervision des services de prise en charge de la malnutrition aiguë sévère dans les UNTA et UNTI. 5 ans d’expérience demandés.",
+    "description": "Sous la supervision du Coordinateur de Projet, le/la Superviseur(e) Nutrition suit la qualité de la détection et du traitement de la malnutrition aiguë sévère, avec ou sans complications médicales, dans les unités thérapeutiques ambulatoires et intensives.",
+    "missions": [
+      "Superviser et former les prestataires de soins sur les protocoles PCIMA.",
+      "Contrôler la qualité des soins, des admissions, du suivi anthropométrique et des références.",
+      "Accompagner les activités de dépistage et de mobilisation communautaire.",
+      "Suivre les intrants nutritionnels, médicaments, stocks et conditions de stockage.",
+      "Vérifier la qualité des données et contribuer au reporting de projet."
+    ],
+    "conditions": [
+      "Diplôme de nutritionniste A1/A0, infirmier A1/A0 ou domaine similaire avec expérience solide.",
+      "Au moins 5 ans d’expérience humanitaire d’urgence dans les activités nutritionnelles et la prise en charge de la malnutrition aiguë sévère.",
+      "Maîtrise des protocoles PCIMA 2016, connaissances ANJE et approche PB Mère.",
+      "Excellent français et swahili écrit et oral.",
+      "Capacité à travailler sous pression et en contexte instable."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé présentant les qualifications et au moins 5 ans d’expérience pertinente.",
+      "Lettre de motivation.",
+      "Diplôme/qualification infirmier A1/A0 ou nutritionniste A1/A0 et attestations d’expérience à joindre selon le portail."
+    ],
+    "preparation": "Faites ressortir les expériences concrètes en UNTA/UNTI, MAS, PCIMA, formation d’agents de santé, supervision formative et suivi des intrants.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://theirc.wd1.myworkdayjobs.com/External/job/Beni-DRC/Superviseur-e-Nutrition_R0000000",
+    "urlCandidature": "https://humanitairehub.com/emploi/superviseure-nutrition/",
+    "sourceUrl": "https://humanitairehub.com/emploi/superviseure-nutrition/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Spécialiste programmes – suivi budgétaire, conformité et livrables",
+    "organisme": "International Medical Corps",
+    "ville": "RDC",
+    "type": "Emploi",
+    "secteur": "Programmes / suivi budgétaire / conformité",
+    "limite": "2027-01-15",
+    "accroche": "Profil finance-programmes : suivi des budgets, conformité des bailleurs et contrôle des livrables. 5 à 7 ans d’expérience.",
+    "description": "Le/la spécialiste planifie et suit l’exécution des budgets, vérifie la conformité aux règles de l’organisation et des bailleurs et assure le suivi des livrables des programmes.",
+    "missions": [
+      "Développer des outils de suivi budgétaire et des tableaux de bord.",
+      "Analyser les écarts et les tendances de dépenses.",
+      "Examiner les dépenses au regard des budgets approuvés et coordonner les révisions.",
+      "Suivre les livrables, les plans d’action, retards et risques.",
+      "Préparer la documentation pour les audits internes et externes.",
+      "Conseiller les responsables budgétaires en lien avec les finances, opérations, achats et programmes."
+    ],
+    "conditions": [
+      "Licence en finance, comptabilité, administration des affaires, administration publique ou domaine proche.",
+      "5 à 7 ans d’expérience en gestion budgétaire, suivi financier et conformité.",
+      "Connaissance du reporting financier et des exigences des bailleurs.",
+      "Excel avancé et familiarité avec un logiciel financier/ERP.",
+      "Rigueur, intégrité et capacité à gérer plusieurs priorités."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV détaillé démontrant les 5 à 7 années d’expérience demandées.",
+      "Lettre de motivation.",
+      "Diplômes et justificatifs d’expérience pertinents; contrôler les pièces obligatoires dans le portail."
+    ],
+    "preparation": "Préparez des exemples de tableaux de bord, de suivi des taux de consommation, d’analyse des écarts, de rapports bailleurs et de préparation d’audits.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
+    "urlCandidature": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
+    "sourceUrl": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Consultant(e) international(e) – DAO pour la sélection d’une firme de gestion des ressources humaines",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Ressources humaines / passation des marchés",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer un dossier d’appel d’offres permettant de sélectionner une firme chargée du recrutement, du suivi des présences et de la paie dans le cadre du RGPH-2. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Consultance_1.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=19979"
+    }
+  },
+  {
+    "titre": "Consultant(e) international(e) – DAO pour les sauvegardes environnementales et sociales du RGPH2",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Environnement / sauvegardes sociales",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Élaborer le DAO et les termes de référence pour sélectionner un cabinet qui produira les instruments de sauvegarde environnementale et sociale du RGPH-2. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Sauvegardes_ES_International.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=19980"
+    }
+  },
+  {
+    "titre": "Consultant(e) international(e) – DAO informatique pour l’infogérance et les tablettes du RGPH2",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Informatique / systèmes d’information",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer le DAO pour sélectionner une firme chargée de l’infogérance, du cloud local, du MDM, de la configuration et du suivi de 150 000 tablettes du recensement. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-conf/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-conf/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-conf/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Tablettes_IT_International.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=19981"
+    }
+  },
+  {
+    "titre": "Consultant(e) international(e) – DAO pour le renforcement des capacités de l’INS",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Statistique / renforcement institutionnel",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer le DAO d’un cabinet chargé de renforcer les capacités de l’Institut national de la statistique autour de la gouvernance statistique, du capital humain, de la transformation numérique, des méthodologies et de la diffusion. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Renforcement_INS_International.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=19982"
+    }
+  },
+  {
+    "titre": "Consultant(e) international(e) – DAO logistique et passation des marchés du RGPH2",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Logistique / achats publics",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Élaborer le DAO du dispositif national de prestations logistiques intégrées pour la réception, le stockage, le transport et la distribution du matériel du recensement. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-log/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-log/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-internationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-log/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Logistique_International.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=19983"
+    }
+  },
+  {
+    "titre": "Consultant(e) national(e) – DAO informatique pour l’infogérance et les tablettes du RGPH",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Informatique / systèmes d’information",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer au niveau national le DAO destiné à sélectionner la firme qui assurera l’infogérance, le cloud/MDM, la configuration et le suivi des tablettes du RGPH. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-configura/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-configura/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-informatique-pour-le-montage-dun-dossier-dappel-doffre-en-vue-de-la-designation-dun-cabinet-pour-linfogerance-la-configura/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Tablettes_IT_National.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=20006"
+    }
+  },
+  {
+    "titre": "Consultant(e) national(e) – DAO pour le renforcement des capacités de l’INS",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Statistique / renforcement institutionnel",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Monter le DAO pour sélectionner un cabinet chargé de renforcer les capacités de l’INS en gouvernance statistique, ressources humaines, technologies, méthodes et diffusion. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le-renforcement-des-capacites-de-linstitut-national-de-la-statistique-ins-de-la-rdc/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Renforcement_INS_National.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=20007"
+    }
+  },
+  {
+    "titre": "Consultant(e) national(e) – DAO pour les sauvegardes environnementales et sociales du RGPH2",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Environnement / sauvegardes sociales",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer le DAO et les termes de référence des études et instruments de sauvegarde environnementale et sociale du recensement. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-elaborer-les-documents-de-sauvegarde-environnementale-et-sociale-du-projet-rgph2/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Sauvegardes_ES_National.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=20008"
+    }
+  },
+  {
+    "titre": "Consultant(e) national(e) – DAO logistique et passation des marchés du RGPH2",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Logistique / achats publics",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Élaborer au niveau national le dossier d’appel d’offres pour le dispositif intégré de prestations logistiques du RGPH-2. Le consultant prépare le marché ; il n’exécute pas le transport ni la distribution. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-logistiq/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-logistiq/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-en-logistique-et-passation-des-marches-pour-lelaboration-du-dossier-dappel-doffres-relatif-au-dispositif-national-de-prestations-logistiq/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "documentPDF": {
+      "nom": "UNFPA_Logistique_National.pdf",
+      "url": "https://humanitairehub.com/?hh_offre_pdf=20009"
+    }
+  },
+  {
+    "titre": "Consultant(e) national(e) – DAO pour la sélection d’une firme de gestion des ressources humaines",
+    "organisme": "UNFPA",
+    "ville": "Kinshasa",
+    "type": "Consultance",
+    "secteur": "Ressources humaines / passation des marchés",
+    "limite": "2026-12-30",
+    "accroche": "Mission de consultance liée au RGPH-2. Date limite annoncée : 30 décembre 2026. Il ne s’agit pas d’un emploi salarié classique.",
+    "description": "Préparer le dossier de consultation pour sélectionner une firme chargée du recrutement, du suivi des présences et de la paie dans le cadre du RGPH-2. Lieu de prestation : Kinshasa. La mission concerne la préparation d’un dossier d’appel d’offres pour le recrutement ultérieur d’un cabinet/prestataire.",
+    "missions": [
+      "Analyser les besoins du projet RGPH-2 et les documents utiles.",
+      "Définir le périmètre des prestations, les termes de référence et les livrables du futur prestataire.",
+      "Structurer les exigences techniques et administratives ainsi que les critères de sélection.",
+      "Préparer un dossier d’appel d’offres complet et exploitable, conformément aux procédures applicables."
+    ],
+    "conditions": [
+      "Le profil international ou national doit correspondre à la catégorie indiquée dans l’intitulé.",
+      "Les qualifications, années d’expérience et références spécifiques varient selon la spécialité : consulter impérativement les termes de référence PDF.",
+      "Les missions demandent une expérience démontrable dans le domaine concerné et dans la préparation de dossiers de consultation/DAO."
+    ],
+    "profilDetail": "Candidature destinée à des consultants expérimentés dans la spécialité affichée (RH, informatique, environnement/social, statistique ou logistique/achats). Vérifiez le niveau d’expérience et la catégorie national/international dans le ToR.",
+    "documents": [
+      "Lettre de motivation et CV détaillé adaptés à la spécialité.",
+      "Copies des diplômes et attestations de bonne fin d’exécution/références de missions similaires lorsque le ToR les demande.",
+      "La liste précise et les critères de notation figurent dans le document original PDF; le consulter avant de soumettre."
+    ],
+    "preparation": "Dans le CV, identifiez séparément les missions de montage de DAO, termes de référence, sélection de prestataires et réalisations dans la spécialité. Joignez des références vérifiables et respectez les livrables/langues imposés par le ToR.",
+    "etapes": [
+      "Ouvrir et lire le ToR PDF associé à cette fiche.",
+      "Vérifier la catégorie national/international, les diplômes, l’expérience spécifique et la grille d’évaluation.",
+      "Préparer le CV détaillé, la lettre, les diplômes et preuves de missions similaires selon le ToR.",
+      "Soumettre via le portail UNFPA indiqué sur l’annonce avant le 30 décembre 2026."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et-paie/",
+    "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et-paie/",
+    "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et-paie/",
+    "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA"
+  },
+  {
+    "titre": "Assistant(e) chargé(e) des réclamations (G-5)",
+    "organisme": "MONUSCO",
+    "ville": "Kinshasa / Beni",
+    "type": "Emploi",
+    "secteur": "Administration / gestion des réclamations",
+    "limite": "2027-01-01",
+    "accroche": "Appui administratif aux commissions d’examen des réclamations de la MONUSCO. Affectations annoncées à Kinshasa et Beni.",
+    "description": "Poste au sein de la Section de la gestion des processus opérationnels de la MONUSCO. L’assistant(e) prépare et suit les dossiers de réclamations destinés aux commissions compétentes.",
+    "missions": [
+      "Préparer les dossiers destinés aux commissions locales d’enquête sur les biens immobiliers et d’examen des réclamations.",
+      "Fournir les éclaircissements et informations demandés par les commissions.",
+      "Assurer le suivi des mesures et recommandations des comités.",
+      "Contribuer au traitement administratif et à la traçabilité des dossiers."
+    ],
+    "conditions": [
+      "La classe du poste est G-5.",
+      "Les critères détaillés de formation et d’expérience doivent être vérifiés sur l’annonce officielle de la MONUSCO."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV/notice personnelle selon le format de candidature des Nations Unies.",
+      "Diplômes, attestations d’emploi et références à jour selon le formulaire Inspira."
+    ],
+    "preparation": "Décrivez précisément vos expériences en administration, gestion de dossiers, suivi de réclamations, gestion documentaire et communication avec les parties prenantes.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
+    "urlCandidature": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
+    "sourceUrl": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Conducteur",
+    "organisme": "Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge (FICR)",
+    "ville": "Beni",
+    "type": "Emploi",
+    "secteur": "Logistique / transport",
+    "limite": "2027-01-07",
+    "accroche": "Poste de conducteur à Beni : conduite sécurisée et entretien quotidien du véhicule.",
+    "description": "Le conducteur assure le transport de personnes ou de biens dans le respect du code de la route et des règles de sécurité de la FICR.",
+    "missions": [
+      "Conduire le véhicule avec prudence et respecter le code de la route.",
+      "Effectuer les contrôles journaliers et hebdomadaires du véhicule.",
+      "Signaler les pannes, incidents et besoins d’entretien.",
+      "Tenir les documents de bord et respecter les consignes de déplacement."
+    ],
+    "conditions": [
+      "Les exigences exactes relatives au permis, à l’expérience et aux connaissances mécaniques sont à vérifier dans l’annonce source."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Copie du permis de conduire valide correspondant à la catégorie exigée.",
+      "Pièce d’identité et attestations d’expérience si demandées par le portail."
+    ],
+    "preparation": "Indiquez la catégorie et la validité du permis, les types de véhicules conduits, l’expérience professionnelle et les formations en conduite défensive si vous en possédez.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/conducteur-8/",
+    "urlCandidature": "https://humanitairehub.com/emploi/conducteur-8/",
+    "sourceUrl": "https://humanitairehub.com/emploi/conducteur-8/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Assistant(e) de gestion des biens (G-5)",
+    "organisme": "MONUSCO",
+    "ville": "Goma",
+    "type": "Emploi",
+    "secteur": "Logistique / gestion des biens",
+    "limite": "2027-01-01",
+    "accroche": "Fonction G-5 dans la gestion des biens et des processus opérationnels de la MONUSCO à Goma.",
+    "description": "Poste rattaché au Bureau de la section de gestion des processus d’affaires de la MONUSCO à Goma, sous la supervision du responsable de la section.",
+    "missions": [
+      "Appuyer la gestion administrative des biens de la mission.",
+      "Assurer le suivi documentaire et la mise à jour des données relatives aux biens.",
+      "Contribuer au contrôle, à la traçabilité et au reporting de gestion des biens."
+    ],
+    "conditions": [
+      "Grade G-5. Les diplômes, années d’expérience et critères linguistiques exacts doivent être vérifiés dans l’avis de vacance des Nations Unies."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "Profil candidat et formulaire Inspira complétés.",
+      "Diplômes, expériences et références professionnelles selon les champs requis par le portail."
+    ],
+    "preparation": "Mettez en avant la gestion de stocks et d’actifs, les inventaires, le suivi de biens, les outils bureautiques et le respect des procédures.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
+    "urlCandidature": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
+    "sourceUrl": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Comptable",
+    "organisme": "Memisa",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Finance / comptabilité",
+    "limite": "2027-01-11",
+    "accroche": "Comptable expérimenté(e) : au moins 5 ans en comptabilité/contrôle de gestion, maîtrise de SAGE et Excel.",
+    "description": "Au sein du service Finance de la Représentation nationale de Memisa en RDC, le/la comptable contribue à la stabilité financière, au contrôle interne et à l’appui aux activités.",
+    "missions": [
+      "Enregistrer quotidiennement les opérations comptables dans SAGE.",
+      "Suivre les comptes de caisse et vérifier les pièces justificatives.",
+      "Contrôler et rapprocher les factures, avances et dépenses.",
+      "Suivre les budgets, contribuer aux clôtures et préparer les audits.",
+      "Assurer le classement et l’archivage des pièces financières."
+    ],
+    "conditions": [
+      "Diplôme en économie, finance, comptabilité, gestion ou équivalent.",
+      "Au moins 5 ans d’expérience en comptabilité et contrôle de gestion.",
+      "Pratique de SAGE, Excel avancé, référentiel OHADA/SYCEBNL et SAGE 100 Cloud.",
+      "Français requis; anglais apprécié."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "Lettre de motivation incluant les prétentions salariales.",
+      "Acte de naissance ou carte d’identité.",
+      "CV récent.",
+      "Copies des diplômes.",
+      "Trois références professionnelles.",
+      "Attestations de services rendus des anciens employeurs."
+    ],
+    "preparation": "Faites ressortir la maîtrise de SAGE 100 Cloud, du référentiel OHADA/SYCEBNL, des clôtures, rapprochements, caisses, audits et tableaux Excel. Ajoutez les trois références demandées.",
+    "etapes": [
+      "Préparer les six pièces requises.",
+      "Indiquer les prétentions salariales dans la lettre de motivation.",
+      "Envoyer le dossier à mkn.recrut@memisa-rdc.org avant le 11 janvier 2027 à 12 h (heure de Kinshasa)."
+    ],
+    "modeCandidature": "email",
+    "url": "https://humanitairehub.com/emploi/comptable/",
+    "urlCandidature": "https://humanitairehub.com/emploi/comptable/",
+    "sourceUrl": "https://humanitairehub.com/emploi/comptable/",
+    "instructions": "La date limite est fixée au 11 janvier 2027 à 12 h, heure de Kinshasa.",
+    "contrat": "CDD",
+    "email": "mkn.recrut@memisa-rdc.org",
+    "objetEmail": "Candidature – Comptable"
+  },
+  {
+    "titre": "Assistant(e) télévision/vidéo (G-6) – 3 postes",
+    "organisme": "MONUSCO",
+    "ville": "Goma, Bunia et Beni",
+    "type": "Emploi",
+    "secteur": "Communication / audiovisuel",
+    "limite": "2027-01-04",
+    "accroche": "Trois postes G-6 dans l’unité multimédia de la MONUSCO, avec affectations à Goma, Bunia et Beni.",
+    "description": "Postes au sein de l’unité multimédia de la Division de la communication stratégique et de l’information de la MONUSCO.",
+    "missions": [
+      "Appuyer les activités de production audiovisuelle et de couverture des événements.",
+      "Participer à la préparation, captation et organisation des contenus vidéo.",
+      "Contribuer à la gestion des équipements et des fichiers multimédias.",
+      "Respecter les standards éditoriaux et les consignes de sécurité."
+    ],
+    "conditions": [
+      "Grade G-6. Les critères détaillés en audiovisuel, expérience, langues et formation sont à vérifier sur le portail officiel."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV/notice personnelle au format demandé sur Inspira.",
+      "Diplômes et preuves d’expérience audiovisuelle ou multimédia.",
+      "Portfolio de réalisations si demandé ou autorisé par l’avis."
+    ],
+    "preparation": "Préparez un portfolio de vidéos, reportages ou productions que vous êtes autorisé à partager. Indiquez les logiciels de montage, les équipements et les responsabilités réellement exercées.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
+    "urlCandidature": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
+    "sourceUrl": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "nombrePostes": 3
+  },
+  {
+    "titre": "Coordinateur(trice) de projet",
+    "organisme": "Medair",
+    "ville": "Bunia",
+    "type": "Emploi",
+    "secteur": "Gestion de projets humanitaires / coordination",
+    "limite": "2026-12-31",
+    "accroche": "Direction et supervision opérationnelle de projets humanitaires multisectoriels à Bunia. Anglais excellent et expérience de management exigés.",
+    "description": "Le/la coordinateur(trice) dirige et supervise la mise en œuvre des projets de terrain, la gestion de la sécurité, les équipes, les relations avec les acteurs et les opérations.",
+    "missions": [
+      "Assurer la mise en œuvre des projets dans les délais, budgets, normes de qualité et exigences des bailleurs.",
+      "Représenter Medair auprès des autorités, communautés et acteurs humanitaires.",
+      "Gérer la sécurité des zones assignées et les plans de contingence.",
+      "Suivre les budgets, subventions, dépenses et conformité.",
+      "Superviser les chefs de projet et renforcer l’équipe."
+    ],
+    "conditions": [
+      "Diplôme universitaire ou qualification supérieure pertinente.",
+      "Excellent anglais écrit et parlé; français selon le lieu d’affectation.",
+      "Au moins 2 ans d’expérience post-diplôme en management.",
+      "Au moins 1 an d’expérience post-diplôme en urgence humanitaire complexe.",
+      "Expérience de gestion de sécurité et de direction d’équipe."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV et dossier de candidature en anglais.",
+      "Diplômes et justificatifs d’expérience de management, d’urgence et de sécurité."
+    ],
+    "preparation": "Le poste demande une forte exposition humanitaire. Illustrez le nombre et le type de projets supervisés, les équipes encadrées, budgets, bailleurs et décisions de gestion de sécurité.",
+    "etapes": [
+      "Lire la fiche Medair et les critères.",
+      "Préparer un dossier en anglais.",
+      "Soumettre uniquement par le portail Medair avant le 31 décembre 2026. Les candidatures par email ne sont pas examinées.",
+      "Prévoir le cours d’orientation Medair (ROC) dans le processus."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.medair.org/jobs/project-coordinator-dr-congo",
+    "urlCandidature": "https://www.medair.org/jobs/project-coordinator-dr-congo",
+    "sourceUrl": "https://humanitairehub.com/emploi/coordinateurtrice-de-projet/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Temps plein – contrat de 2 ans"
+  },
+  {
+    "titre": "Adjoint(e) au coordinateur général en charge des programmes",
+    "organisme": "Médecins du Monde",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Coordination de programmes / management ONG",
+    "limite": "2027-03-23",
+    "accroche": "Poste de coordination senior des programmes de Médecins du Monde en RDC, basé à Kinshasa.",
+    "description": "Assurer la coordination, le pilotage et le développement du portefeuille de programmes de Médecins du Monde en RDC, avec responsabilités sur la stratégie, les grants, le MEAL, les équipes et les partenaires.",
+    "missions": [
+      "Contribuer à la stratégie pays, aux décisions de programmes, partenariats et plaidoyer.",
+      "Superviser les projets à Kinshasa, Goma et Kalemie, leurs activités, résultats, budgets et risques.",
+      "Superviser les subventions, propositions, rapports et conformité des bailleurs.",
+      "Garantir la qualité du suivi, de la collecte et de l’analyse des données MEAL.",
+      "Encadrer les équipes et représenter MdM auprès des bailleurs et partenaires."
+    ],
+    "conditions": [
+      "Expérience préalable obligatoire dans un poste similaire en ONG et la coordination/gestion d’un portefeuille multi-bailleurs.",
+      "Maîtrise du cycle de projet et du suivi budgétaire.",
+      "Expérience significative en management multi-projets et travail avec des populations clés.",
+      "Flexibilité, rigueur, diplomatie et capacité à travailler sous pression."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV.",
+      "Lettre de motivation."
+    ],
+    "preparation": "Décrivez des portefeuilles de projets multi-bailleurs gérés, les budgets, les fonctions MEAL/grants supervisées, les équipes et les partenaires. Le casier judiciaire B3 est demandé aux personnes recrutées, et non listé comme pièce initiale obligatoire.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://apply.workable.com/medecins-du-monde/j/XXXX/",
+    "urlCandidature": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
+    "sourceUrl": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "CDD de 12 mois"
+  },
+  {
+    "titre": "Business Developer et gestionnaire des subventions",
+    "organisme": "Welthungerhilfe (WHH)",
+    "ville": "Goma",
+    "type": "Emploi",
+    "secteur": "Développement de financements / grants",
+    "limite": "2027-01-10",
+    "accroche": "Développer le portefeuille de financements de WHH en RDC et assurer le cycle des subventions.",
+    "description": "Le poste contribue à la mobilisation des ressources du bureau pays à Goma, identifie les opportunités de financement et coordonne la gestion des subventions.",
+    "missions": [
+      "Identifier les opportunités de financement et suivre les priorités des bailleurs.",
+      "Développer les partenariats et analyser les risques/opportunités.",
+      "Coordonner les notes conceptuelles, propositions et budgets avec les équipes/consortiums.",
+      "Suivre le portefeuille de subventions, les révisions budgétaires et la conformité.",
+      "Préparer les rapports bailleurs dans les délais et représenter WHH dans les groupes de coordination."
+    ],
+    "conditions": [
+      "Diplôme universitaire en coopération internationale, management, gestion de programmes ou projets.",
+      "3 à 5 ans d’expérience en développement de financements, gestion de subventions ou rapports bailleurs dans une ONG/organisation internationale.",
+      "Expérience de mise en œuvre de projets et rédaction de propositions.",
+      "Anglais et français excellents à l’écrit et à l’oral."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Lettre de motivation ciblée.",
+      "Diplômes et références de projets/subventions similaires, si demandés sur le portail."
+    ],
+    "preparation": "Citez les bailleurs maîtrisés, les propositions rédigées, les budgets, la taille du portefeuille de grants, les extensions/avenants et les rapports produits.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://career5.successfactors.eu/",
+    "urlCandidature": "https://humanitairehub.com/emploi/business-developer-et-gestionnaire-des-subventions/",
+    "sourceUrl": "https://humanitairehub.com/emploi/business-developer-et-gestionnaire-des-subventions/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat initial de 12 mois, perspectives de prolongation"
+  },
+  {
+    "titre": "Directeur(trice) pays RDC",
+    "organisme": "Oxfam",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Direction pays / management",
+    "limite": "2027-01-13",
+    "accroche": "Direction stratégique du programme Oxfam en RDC et représentation de l’organisation au niveau national.",
+    "description": "Le/la directeur(trice) pays pilote le programme d’Oxfam en RDC, associant réponse humanitaire, développement et plaidoyer, et représente l’organisation auprès des autorités, bailleurs, partenaires, médias et ONG.",
+    "missions": [
+      "Assurer le pilotage stratégique du programme pays.",
+      "Représenter Oxfam auprès du gouvernement, bailleurs, partenaires, secteur privé, médias et ONG.",
+      "Diriger les équipes et les relations extérieures.",
+      "Contribuer à la mobilisation des ressources et à la mise en œuvre de la stratégie pays."
+    ],
+    "conditions": [
+      "Expérience solide de direction dans le développement, l’humanitaire et les relations extérieures.",
+      "Leadership stratégique, capacité d’influence et de mobilisation de financements.",
+      "Anglais et français courants indispensables.",
+      "Disponibilité pour des déplacements sur les sites éloignés, jusqu’à 30 % du temps."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV à jour.",
+      "Lettre de motivation."
+    ],
+    "preparation": "Démontrez votre expérience de direction pays/programmes, de représentation institutionnelle, de collecte de fonds et de pilotage d’équipes et budgets.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://oxfam.current-vacancies.com/",
+    "urlCandidature": "https://humanitairehub.com/emploi/directeurtrice-pays-rdc/",
+    "sourceUrl": "https://humanitairehub.com/emploi/directeurtrice-pays-rdc/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat de 2 ans renouvelable"
+  },
+  {
+    "titre": "Travailleur horaire – Technicien Shelter",
+    "organisme": "Organisation internationale pour les migrations (OIM)",
+    "ville": "Bunia",
+    "type": "Emploi",
+    "secteur": "Abris / WASH / construction",
+    "limite": "2026-12-30",
+    "accroche": "Mission journalière Shelter/WASH à Bunia pour le suivi et l’enregistrement des travaux destinés aux personnes déplacées.",
+    "description": "Sous la supervision de l’assistant Shelter/WASH, le travailleur horaire participe aux activités de construction et de supervision des hangars, douches et latrines sur les sites de déplacés internes.",
+    "missions": [
+      "Enregistrer sur tablette les ouvrages Shelter/WASH réalisés sur les sites.",
+      "Participer au suivi et à la supervision des travaux de construction.",
+      "Rapporter l’évolution et les problèmes observés pendant les travaux.",
+      "Appuyer le contrôle des ouvrages dans le cadre du programme d’assistance aux déplacés."
+    ],
+    "conditions": [
+      "Le statut annoncé est celui de travailleur horaire.",
+      "Les exigences de formation technique, expérience de chantier et pièces justificatives doivent être vérifiées dans l’annonce OIM."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Diplômes ou certificats techniques pertinents.",
+      "Preuves d’expérience en travaux de construction, abris, WASH ou suivi de chantier si disponibles.",
+      "Pièces requises par le portail OIM."
+    ],
+    "preparation": "Présentez les chantiers déjà suivis, les travaux Shelter/WASH connus, votre pratique des outils numériques/tablettes et votre capacité à faire un reporting terrain.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
+    "urlCandidature": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
+    "sourceUrl": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Chef(fe) de projet santé – Bunia",
+    "organisme": "Medair",
+    "ville": "Bunia",
+    "type": "Emploi",
+    "secteur": "Santé / gestion de projets",
+    "limite": "2026-12-30",
+    "accroche": "Gestion d’un projet santé à Bunia. L’échéance indiquée par l’annonce est le 30 décembre 2026.",
+    "description": "Le/la Health Project Manager assure la planification, la mise en œuvre, la supervision et le suivi d’un projet de santé dans le cadre de la réponse de Medair en Ituri.",
+    "missions": [
+      "Planifier et coordonner la mise en œuvre des activités du projet santé.",
+      "Superviser l’équipe et assurer la qualité technique des activités.",
+      "Suivre le budget, les achats et les ressources du projet.",
+      "Assurer le reporting et la coordination avec les autorités sanitaires et acteurs humanitaires."
+    ],
+    "conditions": [
+      "Le profil exige une formation et une expérience pertinentes en santé/projets humanitaires; consulter la fiche officielle Medair pour les années d’expérience, langues et critères complets."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV en anglais.",
+      "Lettre et autres pièces demandées par le formulaire Medair."
+    ],
+    "preparation": "Mettez en avant la gestion de projets santé, la supervision d’équipes, les indicateurs et les relations avec les autorités sanitaires. Le portail Medair précise les critères et pièces définitifs.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.medair.org/jobs/health-project-manager-bunia",
+    "urlCandidature": "https://www.medair.org/jobs/health-project-manager-bunia",
+    "sourceUrl": "https://humanitairehub.com/emploi/cheffe-de-projet-sante-bunia-health-project-manager/",
+    "instructions": "Vérifier immédiatement que l’offre est toujours ouverte sur le portail Medair, compte tenu de l’échéance du 30 décembre 2026.",
+    "contrat": "Temps plein – contrat de 24 mois"
+  },
+  {
+    "titre": "Directeur(trice) pays pour la RD Congo (Country Director)",
+    "organisme": "People in Need (PIN)",
+    "ville": "Bukavu",
+    "type": "Emploi",
+    "secteur": "Direction pays / programmes humanitaires",
+    "limite": "2026-12-31",
+    "accroche": "Direction stratégique de PIN en RDC depuis Bukavu, avec déplacements à Goma et Kinshasa.",
+    "description": "Le/la directeur(trice) pays dirige le programme de PIN en RDC, supervise les programmes, les fonctions opérationnelles et financières, la sécurité et les ressources humaines, et représente l’organisation auprès des bailleurs et autorités.",
+    "missions": [
+      "Définir et piloter la stratégie pays et les plans de programme.",
+      "Superviser la qualité des programmes, le développement de nouvelles interventions et les réponses d’urgence.",
+      "Mobiliser les financements, gérer les relations bailleurs et développer des partenariats.",
+      "Superviser budgets, opérations, sécurité, risques et conformité.",
+      "Diriger l’équipe pays et représenter PIN."
+    ],
+    "conditions": [
+      "Expérience de direction de programmes humanitaires dans des contextes complexes.",
+      "Expérience en gestion d’équipes, mobilisation des ressources, relations bailleurs et développement de programmes.",
+      "Expérience en sécurité, gestion de crise et gestion financière.",
+      "Excellente maîtrise de l’anglais et du français.",
+      "Expérience en RDC ou dans un contexte similaire appréciée."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV.",
+      "Courte lettre de motivation.",
+      "Dossier à préparer en anglais."
+    ],
+    "preparation": "Préparez des exemples de stratégie pays, croissance de portefeuille, mobilisation de fonds, direction d’équipes multi-sites, gestion de crise et relations bailleurs. Les entretiens peuvent se dérouler avant la clôture.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://career.peopleinneed.net/?pos=956",
+    "urlCandidature": "https://career.peopleinneed.net/?pos=956",
+    "sourceUrl": "https://humanitairehub.com/emploi/directeurtrice-pays-pour-la-rd-congo-country-director/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat d’un an renouvelable – poste sans famille"
+  },
+  {
+    "titre": "Responsable des systèmes et des opérations pour la RD Congo",
+    "organisme": "People in Need (PIN)",
+    "ville": "Bukavu",
+    "type": "Emploi",
+    "secteur": "Opérations / finance / RH / logistique",
+    "limite": "2026-12-31",
+    "accroche": "Poste de direction des fonctions support de PIN en RDC : achats, logistique, finances, RH et administration.",
+    "description": "Membre de l’équipe de direction pays, le/la responsable des systèmes et opérations assure la gestion efficace et redevable des fonctions support du programme pays.",
+    "missions": [
+      "Diriger les fonctions achats et logistique, finances, ressources humaines et administration.",
+      "Améliorer les systèmes et procédures opérationnels.",
+      "Veiller au respect des politiques internes et des exigences des bailleurs.",
+      "Renforcer les capacités des équipes sur les systèmes et opérations.",
+      "Contribuer à la gestion et à la performance globale du programme pays."
+    ],
+    "conditions": [
+      "Expérience avérée de management des fonctions support dans une organisation humanitaire ou internationale.",
+      "Compétences en administration, finance, RH, achats et logistique.",
+      "Capacité à diriger des équipes et à veiller à la conformité des procédures.",
+      "Vérifier les exigences détaillées dans l’annonce et le portail PIN."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV à jour.",
+      "Lettre de motivation adaptée à la fonction de direction des opérations.",
+      "Diplômes, références et attestations selon le portail."
+    ],
+    "preparation": "Détaillez les budgets, équipes et fonctions support supervisés, les procédures mises en place et les résultats en contrôle interne, audit et conformité.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://career.peopleinneed.net/?pos=957",
+    "urlCandidature": "https://career.peopleinneed.net/?pos=957",
+    "sourceUrl": "https://humanitairehub.com/emploi/responsable-des-systemes-et-des-operations-pour-la-rd-congo/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat de 12 mois avec possibilité de prolongation"
+  },
+  {
+    "titre": "Directeur pays",
+    "organisme": "Conseil norvégien pour les réfugiés (NRC)",
+    "ville": "Goma",
+    "type": "Emploi",
+    "secteur": "Direction pays / gestion humanitaire",
+    "limite": "2027-01-01",
+    "accroche": "Leadership stratégique et opérationnel des activités du NRC en RDC. Expérience de cadre supérieur/pays d’au moins 5 ans.",
+    "description": "Le/la directeur(trice) pays assure la responsabilité globale des opérations du NRC en RDC dans un contexte sécuritaire et humanitaire complexe.",
+    "missions": [
+      "Définir et adapter la stratégie pays au contexte politique et humanitaire.",
+      "Superviser les programmes, les opérations et la qualité des réponses.",
+      "Représenter le NRC dans les mécanismes inter-agences et mener le plaidoyer.",
+      "Mobiliser les ressources et développer les partenariats.",
+      "Diriger les équipes et renforcer la gestion des risques."
+    ],
+    "conditions": [
+      "Au moins 5 ans comme cadre supérieur/directeur pays dans un contexte humanitaire ou de relèvement.",
+      "Expérience en contextes complexes et instables.",
+      "Maîtrise de l’anglais écrit et oral.",
+      "Permis de conduire valide.",
+      "Connaissance de la RDC et expérience de plaidoyer appréciées."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "Candidature en ligne sur le portail NRC.",
+      "CV et profil candidat avec expériences et références complétés selon le portail."
+    ],
+    "preparation": "Le poste est très senior. Présentez des résultats prouvés en direction pays, gestion de crise, programmes, mobilisation de ressources et plaidoyer. Les personnes ayant déjà postulé à cette annonce republiée ne doivent pas déposer une deuxième candidature.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/21586",
+    "urlCandidature": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/21586",
+    "sourceUrl": "https://humanitairehub.com/emploi/directeur-pays-3/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "24 mois, possibilité de prolongation – grade 12"
+  },
+  {
+    "titre": "Infirmier(ère) Superviseur(e) – 7 postes",
+    "organisme": "Médecins du Monde Belgique",
+    "ville": "Lulimba (Sud-Kivu)",
+    "type": "Emploi",
+    "secteur": "Santé / supervision infirmière",
+    "limite": "2027-01-05",
+    "accroche": "7 postes à Lulimba et dans les zones de santé de Kimbi Lulenge et Kabambare. Date limite : 5 janvier 2027 à 16 h.",
+    "description": "Superviser des activités de santé et renforcer l’accès aux soins essentiels, notamment dans les domaines de santé sexuelle et reproductive, vaccination et prise en charge des populations vulnérables.",
+    "missions": [
+      "Superviser les activités et les équipes de soins dans les structures appuyées.",
+      "Accompagner les activités de santé reproductive et de vaccination.",
+      "Assurer le respect des protocoles de soins, d’hygiène et de qualité.",
+      "Participer au suivi des activités et à la remontée des données sanitaires.",
+      "Contribuer à la coordination avec les autorités sanitaires et communautés."
+    ],
+    "conditions": [
+      "Licence en sciences infirmières ou domaine connexe de la santé (santé publique, sciences médicales, soins infirmiers communautaires, santé communautaire, sciences obstétricales, techniques médicales, gestion des services de santé ou épidémiologie).",
+      "Au moins 2 ans d’expérience dans un poste similaire.",
+      "Expérience en ONG, protection/VBG ou santé sexuelle et reproductive constitue un atout."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV à jour.",
+      "Lettre de motivation.",
+      "Diplôme et attestations professionnelles pertinentes.",
+      "Pièce d’identité et justificatifs demandés dans l’avis ou par le recruteur."
+    ],
+    "preparation": "Présentez les expériences de supervision, les structures sanitaires appuyées, les activités de SSR/vaccination, le suivi de protocoles et la coordination avec les zones de santé.",
+    "etapes": [
+      "Préparer le dossier avec le CV, la lettre, le diplôme et les preuves d’expérience.",
+      "Envoyer à rdc@medecinsdumonde.be avant le 5 janvier 2027 à 16 h 00.",
+      "Mentionner clairement l’intitulé du poste dans l’objet du courriel."
+    ],
+    "modeCandidature": "email",
+    "url": "https://humanitairehub.com/emploi/infirmierere-superviseure/",
+    "urlCandidature": "https://humanitairehub.com/emploi/infirmierere-superviseure/",
+    "sourceUrl": "https://humanitairehub.com/emploi/infirmierere-superviseure/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "nombrePostes": 7,
+    "contrat": "CDD",
+    "email": "rdc@medecinsdumonde.be",
+    "objetEmail": "Candidature – Infirmier(ère) Superviseur(e)"
+  },
+  {
+    "titre": "Responsable des systèmes d’information (P-3)",
+    "organisme": "CNUCED / UNCTAD",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Technologies / systèmes d’information",
+    "limite": "2027-01-16",
+    "accroche": "Poste P-3 à Kinshasa : management de systèmes d’information, notamment liés au système douanier ASYCUDA. 5 ans d’expérience requis.",
+    "description": "La CNUCED recherche un responsable des systèmes d’information pour la planification, le développement, l’intégration, le déploiement et la maintenance de systèmes informatiques et applications métiers.",
+    "missions": [
+      "Gérer les systèmes d’information et les projets informatiques.",
+      "Définir les besoins, spécifications, intégrations et solutions techniques.",
+      "Superviser les tests, la sécurité, le support et la continuité des systèmes.",
+      "Coordonner les formations, la documentation et les utilisateurs.",
+      "Contribuer à l’évolution et à la maintenance de solutions telles qu’ASYCUDA."
+    ],
+    "conditions": [
+      "Master ou diplôme équivalent en informatique, systèmes d’information, mathématiques/statistiques ou domaine pertinent; un premier diplôme avec années additionnelles pertinentes peut être accepté selon l’avis.",
+      "Au moins 5 ans d’expérience progressivement responsable en planification, conception, développement, déploiement ou maintenance de systèmes informatiques.",
+      "Français et anglais requis au niveau indiqué par les Nations Unies.",
+      "Java, Linux et Oracle sont des atouts."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "Profil candidat complet sur le portail ONU/Inspira.",
+      "CV/historique professionnel détaillé.",
+      "Diplômes et attestations d’emploi selon les champs et pièces du portail."
+    ],
+    "preparation": "Détaillez les systèmes conçus, les projets IT gérés, les environnements techniques, les équipes, les utilisateurs et les résultats. Adaptez le CV au niveau P-3 et vérifiez les langues exigées.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.un.org/jobSearchDescription/288163?language=en",
+    "urlCandidature": "https://careers.un.org/jobSearchDescription/288163?language=en",
+    "sourceUrl": "https://humanitairehub.com/emploi/responsable-des-systemes-dinformation-p-3-2/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Coordinateur de Projet – Ebola",
+    "organisme": "ALIMA",
+    "ville": "Bunia, Ituri",
+    "type": "Emploi",
+    "secteur": "Coordination de projet / urgence sanitaire",
+    "limite": "2027-01-07",
+    "accroche": "Coordination opérationnelle d’une réponse Ebola à Bunia. Les candidatures sont traitées au fil de l’eau.",
+    "description": "Le coordinateur de projet représente ALIMA au niveau du projet Ebola et coordonne la planification, la mise en œuvre et les moyens opérationnels de l’intervention.",
+    "missions": [
+      "Coordonner les activités et représenter ALIMA auprès des interlocuteurs locaux.",
+      "Planifier et suivre les opérations médicales et les activités communautaires.",
+      "Coordonner les équipes logistique, finance, RH, sécurité, WASH et laboratoire.",
+      "Suivre les budgets, financements, indicateurs et rapports.",
+      "Appuyer la gestion des risques et la continuité des activités d’urgence."
+    ],
+    "conditions": [
+      "Expérience solide de coordination de projets humanitaires et de gestion d’équipe.",
+      "Capacité à travailler en urgence sanitaire et en environnement complexe.",
+      "Compétences de planification, gestion budgétaire, coordination multisectorielle et représentation.",
+      "Vérifier les diplômes, années d’expérience et langues précisées sur le portail ALIMA."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Lettre de motivation ciblée.",
+      "Diplômes, références et attestations d’expérience pertinentes selon le portail."
+    ],
+    "preparation": "Mettez en avant les urgences sanitaires/humanitaires, la gestion multisectorielle, les équipes, le budget, la sécurité et les relations avec les autorités.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://alliance.alima.ngo/web/login?redirect=/odoo/recruitment/589/action-547?",
+    "urlCandidature": "https://alliance.alima.ngo/web/login?redirect=/odoo/recruitment/589/action-547?",
+    "sourceUrl": "https://humanitairehub.com/emploi/coordinateur-de-projet-ebola-h-f/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "CDD de droit français de 3 mois prolongeable"
+  },
+  {
+    "titre": "Gestionnaire de projet MHPSS d’urgence – Réponse à Ebola",
+    "organisme": "Medair",
+    "ville": "Bunia, Ituri",
+    "type": "Emploi",
+    "secteur": "Santé mentale et soutien psychosocial / urgence Ebola",
+    "limite": "2027-01-29",
+    "accroche": "Gestion d’un programme de santé mentale et soutien psychosocial dans la réponse Ebola à Bunia.",
+    "description": "Le/la gestionnaire dirige et met en œuvre les activités de santé mentale et de soutien psychosocial (MHPSS) dans le cadre de la réponse à Ebola.",
+    "missions": [
+      "Planifier et coordonner les activités MHPSS.",
+      "Encadrer et former le personnel et les partenaires.",
+      "Assurer la qualité des services et le respect des approches techniques.",
+      "Suivre le budget, les indicateurs, la documentation et les rapports.",
+      "Coordonner avec les équipes santé, autorités et acteurs humanitaires."
+    ],
+    "conditions": [
+      "Diplôme en psychologie, santé mentale, travail social ou domaine connexe; Master souhaité.",
+      "Au moins 3 ans d’expérience en gestion de programmes MHPSS internationaux, dont 1 an en urgence humanitaire.",
+      "Bonne maîtrise du français; niveau d’anglais selon l’annonce.",
+      "Disponibilité pour travail de terrain et déplacements."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV en anglais.",
+      "Dossier de candidature en anglais selon le formulaire Medair.",
+      "Diplômes et justificatifs d’expérience MHPSS."
+    ],
+    "preparation": "Décrivez la gestion de programmes MHPSS, les équipes formées, les mécanismes d’orientation, la qualité des services et votre expérience des urgences.",
+    "etapes": [
+      "Lire la fiche Medair et les conditions complètes.",
+      "Préparer le CV en anglais.",
+      "Postuler en ligne; les candidatures par e-mail ne sont pas examinées.",
+      "Prévoir l’orientation ROC requise pour les postes terrain."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.medair.org/jobs/emergency-mhpss-project-manager---ebola-response",
+    "urlCandidature": "https://www.medair.org/jobs/emergency-mhpss-project-manager---ebola-response",
+    "sourceUrl": "https://humanitairehub.com/emploi/gestionnaire-de-projet-mhpss-durgence-reponse-a-ebola/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat initial d’un an – début prévu le 1er mars 2027"
+  },
+  {
+    "titre": "Assistant(e) sécurité et accès humanitaire",
+    "organisme": "Danish Refugee Council (DRC)",
+    "ville": "Beni",
+    "type": "Emploi",
+    "secteur": "Sécurité / accès humanitaire",
+    "limite": "2026-12-31",
+    "accroche": "Appui à l’analyse sécuritaire, aux alertes et à l’accès humanitaire à Beni. Début prévu en janvier 2027.",
+    "description": "Appuyer le suivi de la situation sécuritaire et l’accès humanitaire pour permettre aux équipes de DRC de mener leurs activités en sécurité.",
+    "missions": [
+      "Suivre les incidents et évolutions sécuritaires et préparer des analyses.",
+      "Produire des alertes et rapports destinés aux équipes.",
+      "Identifier les contraintes d’accès et contribuer aux stratégies de négociation et d’accès.",
+      "Appuyer la sécurité des déplacements, des véhicules et les plans de sécurité.",
+      "Maintenir les relations avec les autorités et réseaux locaux."
+    ],
+    "conditions": [
+      "Expérience et connaissances en sécurité, accès humanitaire ou analyse de contexte à vérifier dans l’avis DRC.",
+      "Bonne capacité de rédaction, collecte d’informations et analyse.",
+      "Capacité à travailler dans un environnement instable et à respecter la confidentialité."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV à jour.",
+      "Lettre de motivation.",
+      "Diplômes et attestations d’expérience en sécurité/accès si disponibles.",
+      "Les autres pièces sont précisées dans le portail DRC."
+    ],
+    "preparation": "Donnez des exemples concrets de suivi d’incidents, analyse de contexte, alertes, procédures de mouvement et relations avec les autorités. Ne communiquez aucune information sécuritaire sensible dans le CV.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://drc.ngo/jobs/job/?id=177440",
+    "urlCandidature": "https://drc.ngo/jobs/job/?id=177440",
+    "sourceUrl": "https://humanitairehub.com/emploi/assistant-e-securite-et-acces-humanitaire/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "CDD de 6 mois renouvelable selon financement et performance – statut local"
+  },
+  {
+    "titre": "Chargé(e) des affaires humanitaires – Accès humanitaire",
+    "organisme": "Programme alimentaire mondial (PAM)",
+    "ville": "Beni",
+    "type": "Emploi",
+    "secteur": "Accès humanitaire / coordination",
+    "limite": "2026-12-31",
+    "accroche": "Poste NOB à Beni : stratégie d’accès humanitaire, négociation et suivi des contraintes d’accès. Date limite 31 décembre à 23 h 59, heure de Kinshasa.",
+    "description": "Le/la titulaire contribue à développer et mettre en œuvre la stratégie d’accès humanitaire du PAM à Beni, en veillant à un accès sûr et durable aux populations.",
+    "missions": [
+      "Analyser les contraintes d’accès et suivre l’évolution du contexte.",
+      "Contribuer à la stratégie d’accès et aux démarches de négociation.",
+      "Coordonner avec les acteurs humanitaires, autorités et communautés.",
+      "Promouvoir la sensibilité aux conflits et le suivi des risques.",
+      "Produire des analyses et rapports sur les conditions d’accès."
+    ],
+    "conditions": [
+      "Le niveau annoncé est NOB; consulter le portail PAM pour les diplômes, expériences, compétences et langues exacts.",
+      "Expérience pertinente en accès humanitaire, coordination, négociation ou affaires humanitaires attendue."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV/profil à jour sur le portail PAM.",
+      "Lettre de motivation ou réponses aux critères de présélection si demandées.",
+      "Diplômes et attestations correspondant aux exigences du portail."
+    ],
+    "preparation": "Mettez en avant les expériences de négociation d’accès, coordination humanitaire, analyse de contexte, gestion des risques et relations communautaires.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Beni-Congo-The-Dem-RepOf/Humanitarian-Access-Officer_JR129406-2",
+    "urlCandidature": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Beni-Congo-The-Dem-RepOf/Humanitarian-Access-Officer_JR129406-2",
+    "sourceUrl": "https://humanitairehub.com/emploi/chargee-des-affaires-humanitaires-acces-humanitaire/",
+    "instructions": "Date limite affichée : 31 décembre 2026 à 23 h 59, heure de Kinshasa.",
+    "contrat": "CDD de 12 mois – niveau NOB"
+  },
+  {
+    "titre": "People & Culture Officer (Responsable RH et culture)",
+    "organisme": "World Vision International",
+    "ville": "Tshikapa, Kasaï",
+    "type": "Emploi",
+    "secteur": "Ressources humaines / administration du personnel",
+    "limite": "2026-12-31",
+    "accroche": "Un poste RH à Tshikapa pour assurer le soutien quotidien au personnel et à la culture organisationnelle.",
+    "description": "Le/la People & Culture Officer fournit un appui RH quotidien au programme de World Vision au Kasaï, en lien avec la direction du programme et la coordination People & Culture.",
+    "missions": [
+      "Assurer l’appui quotidien en gestion des ressources humaines.",
+      "Contribuer à l’administration du personnel et au suivi des dossiers RH.",
+      "Accompagner les responsables dans les questions de gestion des équipes.",
+      "Promouvoir une culture de travail inclusive et conforme aux politiques de World Vision."
+    ],
+    "conditions": [
+      "Lieu : Tshikapa, province du Kasaï.",
+      "Le niveau de formation, les années d’expérience et les compétences RH détaillées sont à vérifier dans l’avis officiel et sur le portail World Vision."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Lettre de motivation si demandée par le portail.",
+      "Diplômes et attestations d’expérience RH à joindre selon le formulaire."
+    ],
+    "preparation": "Mettez en avant l’administration du personnel, le recrutement, les dossiers employés, la conformité RH, le support aux managers et la gestion des relations de travail.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Tshikapa-Democratic-Republic-of-Congo/People---Culture-Officer_JR54736",
+    "urlCandidature": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Tshikapa-Democratic-Republic-of-Congo/People---Culture-Officer_JR54736",
+    "sourceUrl": "https://humanitairehub.com/emploi/people-culture-officer-responsable-des-ressources-humaines-et-de-la-culture/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat à durée déterminée",
+    "nombrePostes": 1
+  },
+  {
+    "titre": "Responsable de l’information publique (NOC)",
+    "organisme": "MONUSCO / Radio Okapi",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Communication / information publique",
+    "limite": "2026-12-31",
+    "accroche": "Poste national NO-C au sein de Radio Okapi à Kinshasa. Avis de vacance ONU n° 290578.",
+    "description": "Responsabilité de l’information publique au sein de Radio Okapi, dans la Division de la communication stratégique et de l’information de la MONUSCO.",
+    "missions": [
+      "Contribuer à la définition et à la mise en œuvre de la ligne éditoriale et des activités d’information publique.",
+      "Coordonner la production et la diffusion d’informations fiables.",
+      "Superviser les contenus, relations médias et activités de communication.",
+      "Assurer la coordination et le reporting au sein de l’unité."
+    ],
+    "conditions": [
+      "Poste national NO-C.",
+      "Diplômes, expérience professionnelle, compétences éditoriales et langues selon l’avis ONU n° 290578; vérifier les critères exacts dans Inspira."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "Profil Inspira et historique professionnel complet.",
+      "Diplômes, attestations et références selon les pièces requises par le portail des Nations Unies."
+    ],
+    "preparation": "Valorisez la direction éditoriale, la radio, le journalisme, la communication institutionnelle, le management et la capacité à traiter des sujets sensibles.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290578&UNAction=Apply&languageCd=FRA",
+    "urlCandidature": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290578&UNAction=Apply&languageCd=FRA",
+    "sourceUrl": "https://humanitairehub.com/emploi/responsable-de-linformation-publique-noc/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+  },
+  {
+    "titre": "Chargé(e) de mission – Plateforme d’assistance aux pays (CSP), Services aux entreprises",
+    "organisme": "FICR",
+    "ville": "Kinshasa",
+    "type": "Emploi",
+    "secteur": "Services aux entreprises / appui pays",
+    "limite": "2026-12-30",
+    "accroche": "Poste national de 12 mois à Kinshasa, référence de poste S19637. Date limite : 30 décembre 2026.",
+    "description": "Fonction d’appui à la plateforme d’assistance aux pays de la FICR et aux services aux entreprises. Les tâches détaillées et les critères doivent être consultés dans l’annonce de la FICR.",
+    "missions": [
+      "Appuyer les services de la plateforme d’assistance aux pays.",
+      "Contribuer à la coordination et à la fourniture des services aux équipes pays.",
+      "Assurer le suivi administratif et opérationnel des activités relevant du poste."
+    ],
+    "conditions": [
+      "Poste national basé à Kinshasa.",
+      "Durée annoncée : 12 mois.",
+      "Les diplômes, l’expérience, les compétences et les langues exigés sont à vérifier sur la fiche officielle FICR."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV actualisé.",
+      "Lettre de motivation et justificatifs selon le portail de recrutement FICR."
+    ],
+    "preparation": "Adaptez votre CV au domaine des services d’appui aux pays et relevez dans l’avis officiel les compétences techniques et administratives spécifiques avant l’envoi.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162633&jobTitle=Officer+Country+Support+Platform+CSP+Corporate+Service",
+    "urlCandidature": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162633&jobTitle=Officer+Country+Support+Platform+CSP+Corporate+Service",
+    "sourceUrl": "https://humanitairehub.com/emploi/chargee-de-mission-plateforme-dassistance-aux-pays-csp-services-aux-entreprises/",
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "contrat": "Contrat national – 12 mois"
+  },
+  {
+    "titre": "Coordinateur/trice RH – 2 ans en tandem, rotation 4 mois / 4 mois",
+    "organisme": "Médecins Sans Frontières (MSF)",
+    "ville": "RDC",
+    "type": "Emploi",
+    "secteur": "Ressources humaines / coordination internationale",
+    "limite": "2027-01-06",
+    "accroche": "Poste de coordination RH en tandem pour la RDC. Date limite : 6 janvier 2027 à 23 h 59, heure d’Europe centrale.",
+    "description": "Le/la Coordinateur(trice) RH définit, adapte, planifie et supervise les politiques et pratiques RH en fonction des objectifs opérationnels de MSF et des besoins de la mission.",
+    "missions": [
+      "Définir et superviser les politiques, outils et procédures RH de la mission.",
+      "Anticiper les besoins en personnel et garantir la disponibilité des compétences.",
+      "Accompagner la gestion des effectifs, performances et relations professionnelles.",
+      "Conseiller les responsables opérationnels et assurer la cohérence des pratiques RH.",
+      "Contribuer au développement des équipes et à la gestion de la mission."
+    ],
+    "conditions": [
+      "Expérience solide en gestion et coordination des ressources humaines dans des contextes complexes.",
+      "Capacité à définir des politiques RH, gérer des équipes et accompagner des responsables.",
+      "Disponibilité pour le système tandem 4 mois en mission / 4 mois de repos pendant 2 ans.",
+      "Vérifier les critères linguistiques et techniques complets sur le portail MSF."
+    ],
+    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
+    "documents": [
+      "CV à jour.",
+      "Lettre de motivation selon les instructions du portail MSF.",
+      "Diplômes et preuves d’expérience RH pertinents."
+    ],
+    "preparation": "Présentez les contextes géographiques et opérationnels où vous avez dirigé les RH, le nombre d’employés, les systèmes RH, la planification des effectifs, les relations sociales et les résultats obtenus.",
+    "etapes": [
+      "Ouvrir l’annonce source et lire toutes les conditions.",
+      "Préparer les documents exigés dans l’avis.",
+      "Soumettre la candidature via le canal officiel indiqué.",
+      "Conserver une copie du dossier et la confirmation d’envoi."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.msf-applications.org/job-invite/10426/",
+    "urlCandidature": "https://careers.msf-applications.org/job-invite/10426/",
+    "sourceUrl": "https://humanitairehub.com/emploi/coordinateur-trice-rh-2-ans-en-tandem-entierement-remunere-rotation-de-4-mois-4-4/",
+    "instructions": "La date limite affichée est 6 janvier 2027 à 23 h 59 (heure d’Europe centrale).",
+    "contrat": "Poste en tandem de 2 ans, 4 mois de mission / 4 mois de repos, entièrement rémunéré"
   }
-
 ];
