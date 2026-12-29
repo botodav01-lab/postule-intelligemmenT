@@ -1773,5 +1773,517 @@ const OFFRES = [
     "sourceUrl": "https://www.findafrik.com/candidats/offres/chef-de-mission-expert-en-conflits-miniers-21f22ce4",
     "vigilance": "Mission sous réserve d’attribution : aucune mission ne doit être considérée comme acquise avant confirmation. Candidatures féminines encouragées.",
     "instructions": "Les modalités contractuelles et la rémunération ne sont pas précisées dans l’annonce partagée."
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Auditeur Finance",
+    "nombrePostes": 5,
+    "secteur": "Finance, audit et contrôle",
+    "accroche": "5 postes à Kisanfu. Bac+3/4 ou plus en finance, audit, comptabilité ou gestion, avec plus de 4 ans d’expérience et un anglais CET-4 minimum.",
+    "description": "CMOC Kisanfu Mining recherche des Auditeurs Finance pour contribuer au contrôle des budgets, des coûts de projets, des achats, des travaux de construction et des systèmes de gestion financière liés à la fonderie et à la production.",
+    "missions": [
+      "Examiner les plans financiers et les budgets de conception de la fonderie, ainsi que les coûts prévisionnels des projets.",
+      "Participer à l’optimisation des coûts et des budgets des projets, et formuler des recommandations pour améliorer le retour sur investissement.",
+      "Auditer les appels d’offres d’externalisation et vérifier la conformité financière des contrats et des procédures de mise en concurrence.",
+      "Participer au suivi financier des travaux, à l’inspection des factures, à l’acceptation des travaux et au règlement financier final.",
+      "Contribuer au contrôle interne, à l’identification des risques et fraudes potentielles et à l’audit des procédures de sécurité financière.",
+      "Examiner les systèmes de gestion de la production, notamment les rendements et les stocks."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle (Bac+3/4) ou supérieur en Finance, Audit, Comptabilité ou Gestion.",
+      "Plus de 4 ans d’expérience professionnelle pertinente en audit interne, audit de projets de construction ou contrôle de gestion industriel.",
+      "Anglais de niveau CET-4 ou supérieur : exigence présentée comme indispensable pour lire les contrats internationaux et les rapports financiers.",
+      "Maîtrise du Pack Office, notamment Excel avancé ; notions d’AutoCAD pour lire des plans de zonage d’entrepôts.",
+      "Proactivité, minutie, intégrité, sens des responsabilités et capacité à identifier les risques financiers."
+    ],
+    "profilDetail": "Le profil recherché combine compétences financières et capacité à contrôler des opérations industrielles. Les expériences les plus pertinentes à faire ressortir sont l’audit interne, l’audit de marchés ou de chantiers, le contrôle budgétaire, l’analyse de coûts, la gestion des stocks et l’utilisation avancée d’Excel.",
+    "preparation": "Dans le CV, détaillez les missions d’audit réalisées, les budgets ou contrats contrôlés, les outils utilisés et les résultats obtenus. Mentionnez clairement les années d’expérience et votre niveau d’anglais. Dans la lettre, reliez votre expérience aux projets de construction, à la fonderie et au contrôle des coûts. Ne revendiquez AutoCAD que si vous pouvez réellement l’utiliser.",
+    "objetEmail": "Candidature – Auditeur Finance",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU AUDITEUR FINANCE.pdf",
+      "url": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Chef de division logistique",
+    "nombrePostes": 5,
+    "secteur": "Logistique et supply chain",
+    "accroche": "5 postes à Kisanfu. Formation en logistique, supply chain ou ingénierie industrielle, plus de 4 ans d’expérience et anglais CET-4 ou supérieur.",
+    "description": "Le Chef de division logistique participe au pilotage des flux, des approvisionnements, des espaces de stockage, des achats et des contrats logistiques liés aux projets de fonderie et aux opérations minières.",
+    "missions": [
+      "Participer à l’examen des plans logistiques de la fonderie, des flux de matières premières et de l’implantation des zones de stockage.",
+      "Optimiser les processus de transport et de stockage afin d’améliorer l’efficacité et de réduire les coûts.",
+      "Superviser les appels d’offres, les négociations et la gestion des contrats majeurs de transport et de services logistiques.",
+      "Superviser l’inspection, l’acceptation et la documentation des prestations logistiques de construction et d’exploitation.",
+      "Contribuer au règlement des litiges avec les prestataires et à la conformité du transport des produits dangereux.",
+      "Mettre en place le suivi des stocks, des flux et des indicateurs de performance logistique."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle (Bac+3/4) ou supérieur en Logistique, Supply Chain Management ou Ingénierie industrielle.",
+      "Anglais CET-4 ou supérieur.",
+      "Plus de 4 ans d’expérience pertinente, idéalement dans une fonction de supervision en environnement industriel lourd : mines, métallurgie ou construction.",
+      "Maîtrise des logiciels de gestion des stocks, notamment SAP, et du Pack Office avec Excel avancé.",
+      "La maîtrise d’AutoCAD pour l’aménagement des espaces logistiques constitue un atout.",
+      "Leadership, rigueur dans le suivi des flux, sens des responsabilités et connaissance des risques liés au transport de charges lourdes et de produits chimiques."
+    ],
+    "profilDetail": "L’annonce cible un profil expérimenté capable de superviser des activités logistiques en milieu industriel. Les expériences en gestion de stocks, approvisionnement, contrats de transport, gestion de prestataires, SAP et supervision d’équipes sont particulièrement pertinentes.",
+    "preparation": "Présentez les volumes, stocks, flux, contrats, fournisseurs ou équipes que vous avez effectivement suivis. Précisez votre maîtrise de SAP et d’Excel avancé, votre expérience en milieu minier ou industriel et votre niveau d’anglais. AutoCAD est un atout, pas une exigence annoncée comme obligatoire.",
+    "objetEmail": "Candidature – Chef de division logistique",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU CHEF DE DIVISION LOGISTIQUE_0002.pdf",
+      "url": "/CMOCK%20KISANFU%20CHEF%20DE%20DIVISION%20LOGISTIQUE_0002.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Interprète chinois – français – anglais",
+    "nombrePostes": 20,
+    "secteur": "Interprétariat et communication",
+    "accroche": "20 postes à Kisanfu. Maîtrise excellente du chinois, de l’anglais et du français ; au moins 1 an d’expérience en interprétariat.",
+    "description": "CMOC Kisanfu Mining recherche des interprètes pour faciliter la communication entre les équipes et partenaires, traduire les documents et assurer l’interprétation lors des réunions, expositions et conférences.",
+    "missions": [
+      "Traduire les correspondances et les différents documents de l’entreprise.",
+      "Appuyer la liaison commerciale externe.",
+      "Assurer l’interprétation lors d’expositions et de conférences importantes.",
+      "Réviser les manuscrits et documents traduits, notamment les traductions entre le chinois et le français.",
+      "Assurer la traduction commerciale pour les différents départements du site.",
+      "Contribuer à l’accueil et à l’accompagnement des visiteurs."
+    ],
+    "conditions": [
+      "Diplôme universitaire en interprétation, linguistique ou dans un domaine technique pertinent, par exemple mécanique, métallurgie, électricité, mines ou chimie.",
+      "Un parcours d’études en Chine constitue un atout.",
+      "Au moins 1 année d’expérience comme interprète, de préférence dans une mine ou un environnement industriel lourd.",
+      "Excellente maîtrise du chinois, de l’anglais et du français ; la connaissance des langues vernaculaires de la RDC est un atout.",
+      "Connaissances solides en mines, chimie et électronique ; maîtrise de Microsoft Office.",
+      "Aisance en communication publique, résistance à la pression et capacité à travailler dans un environnement multiculturel et multilingue."
+    ],
+    "profilDetail": "La combinaison linguistique demandée est importante : chinois, anglais et français doivent être maîtrisés à un excellent niveau. L’expérience en traduction technique ou commerciale dans les mines, la métallurgie, l’électricité ou la chimie sera utile pour démontrer votre capacité à comprendre le vocabulaire spécialisé.",
+    "preparation": "Indiquez séparément votre niveau réel dans chaque langue, les combinaisons de traduction/interprétation que vous pratiquez et les secteurs dans lesquels vous avez travaillé. Ajoutez des exemples de missions ou de documents traduits, uniquement s’ils sont autorisés à être partagés et sans divulguer d’informations confidentielles.",
+    "objetEmail": "Candidature – Interprète",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU INTERPRETE-1.pdf",
+      "url": "/CMOCK%20KISANFU%20INTERPRETE-1.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Superviseur chargé des infrastructures",
+    "nombrePostes": 5,
+    "secteur": "Génie civil et infrastructures",
+    "accroche": "5 postes à Kisanfu. Licence ou diplôme supérieur en génie civil, construction ou gestion des infrastructures, avec 4 ans d’expérience et anglais CET-4.",
+    "description": "Le poste porte sur le suivi des infrastructures industrielles et minières : bâtiments, routes d’accès, réseaux d’eau et d’assainissement, travaux de construction, maintenance et sécurité des chantiers.",
+    "missions": [
+      "Examiner les plans de conception des bâtiments industriels, routes d’accès, réseaux d’eau et d’assainissement, ainsi que les dessins de génie civil.",
+      "Participer à l’optimisation des plans d’aménagement du site et des réseaux pour améliorer la logistique interne.",
+      "Contribuer aux appels d’offres et à la gestion des contrats de construction et de maintenance avec les entreprises du BTP.",
+      "Superviser les chantiers, inspecter les matériaux, contrôler les ouvrages achevés et suivre les étapes de construction.",
+      "Préparer les documents de sécurité pour les travaux en hauteur, les fouilles et les structures.",
+      "Participer à la gestion du patrimoine, au suivi des réparations, des réseaux d’eau potable et d’eaux usées ainsi qu’à l’entretien des voiries."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle (Licence) ou supérieur ; spécialisation en Génie civil, Construction ou Gestion des infrastructures préférée.",
+      "Anglais CET-4 ou supérieur, notamment pour lire les plans et normes de construction internationaux.",
+      "Plus de 4 ans d’expérience pertinente dans la gestion d’infrastructures industrielles, idéalement sur un site minier ou un complexe énergétique.",
+      "Maîtrise des techniques de génie civil, des structures métalliques et de la gestion des réseaux hydrauliques.",
+      "Compréhension des contraintes que les équipements lourds de fonderie imposent aux infrastructures.",
+      "Rigueur dans le suivi des chantiers, coordination et maîtrise des risques de construction."
+    ],
+    "profilDetail": "Le recruteur attend une expérience concrète de suivi et de supervision des infrastructures industrielles. Les projets de bâtiments, routes, réseaux hydrauliques, structures métalliques, chantiers miniers ou énergétiques sont à détailler.",
+    "preparation": "Présentez les chantiers ou infrastructures suivis, votre rôle exact, les types de plans lus, les entreprises ou équipes coordonnées et les mesures de sécurité appliquées. Distinguez bien votre participation de la responsabilité globale du projet.",
+    "objetEmail": "Candidature – Superviseur chargé des infrastructures",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU SUPERVISEUR CHARGE DES INFRASTRUCTURES-1.pdf",
+      "url": "/CMOCK%20KISANFU%20SUPERVISEUR%20CHARGE%20DES%20INFRASTRUCTURES-1.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Technicien concassage mines",
+    "nombrePostes": 40,
+    "secteur": "Mines, concassage et maintenance industrielle",
+    "accroche": "40 postes à Kisanfu. Formation technique de premier cycle ou supérieure, plus de 4 ans d’expérience en concassage et anglais CET-4 ou supérieur.",
+    "description": "Le Technicien concassage mines contribue à l’exploitation, au réglage, à l’inspection et à la maintenance des installations de concassage primaire et secondaire, ainsi qu’au suivi du minerai concassé avant les étapes de broyage et de lixiviation.",
+    "missions": [
+      "Participer à l’examen des plans de conception des unités de concassage, des concasseurs à mâchoires, giratoires ou à cônes, des trémies et des convoyeurs.",
+      "Contribuer à l’optimisation des réglages d’ouverture et de l’alimentation des concasseurs pour atteindre le débit et la granulométrie ciblés.",
+      "Participer à la gestion des pièces d’usure, aux achats et aux contrats de sous-traitance pour le remplacement des composants.",
+      "Suivre l’installation et l’état des équipements, les inspections, les tests de performance et l’acceptation des travaux.",
+      "Contribuer aux procédures de sécurité de chantier et de maintenance sécurisée.",
+      "Participer au suivi technique de l’installation de concassage et des stocks de minerai concassé."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle à temps plein ou supérieur ; spécialisation préférée en Métallurgie, Génie mécanique ou Maintenance industrielle.",
+      "Anglais CET-4 ou supérieur, notamment pour lire les schémas techniques et les manuels d’entretien.",
+      "Plus de 4 ans d’expérience pertinente dans l’exploitation ou la maintenance d’installations de concassage primaire et secondaire.",
+      "Maîtrise du fonctionnement des concasseurs industriels à mâchoires et giratoires, ainsi que des systèmes de convoyage.",
+      "Compréhension de la chaîne de traitement et de l’impact de la qualité du concassage sur le broyage et la lixiviation.",
+      "Rigueur d’inspection, connaissance des risques liés aux charges suspendues, aux bruits, vibrations et poussières."
+    ],
+    "profilDetail": "Le poste s’adresse à un technicien expérimenté en usine de concassage. Faites ressortir les types de concasseurs utilisés, les circuits de convoyage, les opérations de maintenance, le suivi des pièces d’usure et les règles HSE appliquées.",
+    "preparation": "Précisez les installations sur lesquelles vous avez travaillé, leur type (primaire/secondaire), les équipements maîtrisés et les opérations réalisées. Mentionnez votre expérience réelle sur les concasseurs à mâchoires, giratoires, à cônes et les convoyeurs, sans élargir artificiellement votre expérience.",
+    "objetEmail": "Candidature – Technicien concassage mines",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU TECHNICIEN CONCASSAGE MINES-1.pdf",
+      "url": "/CMOCK%20KISANFU%20TECHNICIEN%20CONCASSAGE%20MINES-1.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Technicien électricien mines",
+    "nombrePostes": 10,
+    "secteur": "Électricité industrielle et automatisation",
+    "accroche": "10 postes à Kisanfu. Licence/BTS ou supérieur en génie électrique, électrotechnique ou automatisation industrielle ; 4 ans d’expérience et anglais CET-4.",
+    "description": "Le Technicien électricien mines intervient sur les installations électriques de la mine et de la fonderie, la distribution haute et basse tension, les équipements électriques et les activités de maintenance, d’essai et de mise en service.",
+    "missions": [
+      "Examiner les plans de conception électrique de la mine et de la fonderie, les schémas de distribution haute et basse tension et les plans d’installation.",
+      "Participer à l’optimisation des réseaux électriques et de la compensation de l’énergie réactive.",
+      "Contribuer aux appels d’offres pour les transformateurs, moteurs et systèmes de contrôle, ainsi qu’à la gestion des contrats de maintenance.",
+      "Superviser l’installation des équipements, l’inspection des mises à la terre, les tests d’acceptation et la mise en service des systèmes de distribution.",
+      "Préparer les documents de sécurité électrique, les habilitations et les procédures de consignation.",
+      "Participer à la maintenance préventive, à la gestion des pièces de rechange et au suivi des automatismes de production."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle (Licence/BTS) ou supérieur en Génie électrique, Électrotechnique ou Automatisation industrielle.",
+      "Anglais CET-4 ou supérieur pour lire les schémas électriques et les manuels d’équipement.",
+      "Plus de 4 ans d’expérience pertinente en maintenance électrique industrielle, idéalement dans une usine ou une mine.",
+      "Connaissance des équipements liés au broyage, à la lixiviation et à l’extraction électrolytique.",
+      "Maîtrise des risques liés à la haute tension, aux arcs électriques et aux environnements humides, avec application stricte des règles de sécurité."
+    ],
+    "profilDetail": "Le profil doit associer formation électrique et expérience de maintenance industrielle. Les interventions sur moteurs, transformateurs, réseaux HT/BT, mise à la terre, consignation, automatisation ou équipements de traitement minier sont à présenter clairement.",
+    "preparation": "Détaillez les installations électriques entretenues, les tensions et équipements réellement maîtrisés, les essais effectués et les procédures de sécurité appliquées. Mentionnez vos habilitations électriques uniquement si elles sont valides et documentables.",
+    "objetEmail": "Candidature – Technicien électricien mines",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU TECHNICIEN ELECTRICIEN MINES-1.pdf",
+      "url": "/CMOCK%20KISANFU%20TECHNICIEN%20ELECTRICIEN%20MINES-1.pdf"
+    }
+  },
+  {
+    "organisme": "CMOC Kisanfu Mining SARL (KFM)",
+    "ville": "Kisanfu, à environ 55 km de Kolwezi",
+    "type": "Emploi",
+    "limite": "2027-01-16",
+    "contrat": "Contrat à durée déterminée — 1 an",
+    "modeCandidature": "email",
+    "email": "recrutement@kfm.cmoc.com",
+    "emailCc": "",
+    "documents": [
+      "Lettre de motivation.",
+      "Curriculum Vitae (CV) actualisé.",
+      "Copies des diplômes.",
+      "Attestations de service rendu / attestations d’expérience.",
+      "Copie de la carte ONEM.",
+      "Copie de la carte d’identité."
+    ],
+    "etapes": [
+      "Vérifier que le diplôme, l’expérience et les compétences linguistiques correspondent réellement aux critères du poste.",
+      "Préparer une lettre de motivation ciblée, un CV à jour, les copies des diplômes, les attestations de service, la carte ONEM et la carte d’identité.",
+      "Envoyer le dossier complet à recrutement@kfm.cmoc.com ou le déposer sous pli fermé au bureau indiqué dans la fiche.",
+      "Pour un envoi par e-mail, utiliser un objet clair : « Candidature – [intitulé exact du poste] ». Cet objet est une suggestion pratique, pas une consigne explicitement imposée.",
+      "Conserver une copie du dossier et une preuve d’envoi ou de dépôt."
+    ],
+    "adresseDepot": "Bureau de CMOC Kisanfu Mining, sis avenue Kisanfu n° 1, C/Bayeke, territoire de Lubudi, province du Lualaba.",
+    "instructions": "L’annonce est ouverte à tous les candidats répondant aux critères. Les candidatures incomplètes ne sont pas acceptées. L’entreprise indique ne recevoir aucun paiement à aucune étape du recrutement. L’âge minimum indiqué est de 18 ans.",
+    "vigilance": "Les postes sont basés à Kisanfu, à environ 55 km à l’est de Kolwezi. Vérifiez votre capacité à travailler sur un site minier et dans un environnement industriel où le port des équipements de protection individuelle est obligatoire. Aucun paiement ne doit être effectué pour postuler.",
+    "sourceUrl": "/CMOCK%20KISANFU%20AUDITEUR%20FINANCE.pdf",
+    "titre": "Technicien métallurgiste mines",
+    "nombrePostes": 20,
+    "secteur": "Métallurgie et hydrométallurgie",
+    "accroche": "20 postes à Kisanfu. Diplôme de premier cycle ou supérieur, spécialisation en métallurgie préférable, 4 ans d’expérience et anglais CET-4.",
+    "description": "Le Technicien métallurgiste participe à la conception, à l’optimisation, à la supervision et au suivi technique des opérations de la fonderie et des procédés de production.",
+    "missions": [
+      "Examiner les plans de conception professionnelle de la fonderie, les dessins préliminaires et les documents de construction du projet.",
+      "Participer à l’optimisation des plans des projets de fonderie et proposer des améliorations techniques.",
+      "Contribuer aux appels d’offres pour l’externalisation des projets de fusion et à la gestion des contrats.",
+      "Participer à la supervision, à l’inspection, à l’acceptation et au règlement des travaux de construction du projet de fusion.",
+      "Préparer les documents de sécurité de la production de la fonderie et les procédures techniques d’exploitation.",
+      "Participer à l’élaboration du système de gestion technique de la fonderie et du système de gestion de la production."
+    ],
+    "conditions": [
+      "Diplôme de premier cycle à temps plein ou supérieur ; une spécialisation en métallurgie est préférable.",
+      "Anglais CET-4 ou supérieur.",
+      "Plus de 4 ans d’expérience professionnelle pertinente.",
+      "Maîtrise des procédés hydrométallurgiques tels que le broyage, la lixiviation et l’extraction électrolytique.",
+      "Maîtrise d’AutoCAD, du Pack Office et d’autres logiciels de bureau.",
+      "Proactivité, minutie, responsabilité et capacité à identifier les risques liés aux opérations de production."
+    ],
+    "profilDetail": "Le poste vise un profil technique de métallurgie connaissant les procédés de traitement minier. Les expériences en broyage, lixiviation, extraction électrolytique, fonderie, suivi de production et documentation technique sont à mettre en évidence.",
+    "preparation": "Présentez les procédés que vous connaissez réellement, les installations sur lesquelles vous avez travaillé et votre rôle dans la production ou l’amélioration des opérations. Donnez des exemples concrets de respect des procédures HSE et de suivi technique.",
+    "objetEmail": "Candidature – Technicien métallurgiste mines",
+    "documentPDF": {
+      "nom": "CMOCK KISANFU TECHNICIEN METALLURGISTE-1.pdf",
+      "url": "/CMOCK%20KISANFU%20TECHNICIEN%20METALLURGISTE-1.pdf"
+    }
+  },
+  {
+    "titre": "Opérateurs d’équipements miniers polyvalents",
+    "organisme": "Mutanda Mining SARL (MUMI)",
+    "ville": "Kolwezi",
+    "type": "Emploi",
+    "secteur": "Conduite d’engins miniers",
+    "limite": "2027-01-06",
+    "nombrePostes": 45,
+    "contrat": "Contrat à durée déterminée — durée non précisée dans l’avis",
+    "accroche": "45 postes répartis entre bulldozers, niveleuses, chargeuses, compacteurs, camions CAT 777, camions-citernes à carburant et camions d’arrosage. Échéance : 6 janvier 2027.",
+    "description": "MUMI recrute des opérateurs d’équipements miniers pour soutenir les activités d’une mine à ciel ouvert. Le titulaire doit conduire l’engin assigné de manière sûre et efficace, contribuer aux objectifs de production et respecter les procédures de santé, sécurité et environnement.",
+    "missions": [
+      "Conduire l’équipement minier assigné conformément aux consignes de production et aux procédures de sécurité.",
+      "Effectuer les contrôles avant démarrage et s’assurer du bon état de fonctionnement de l’engin.",
+      "Signaler les défaillances mécaniques, problèmes opérationnels et incidents à l’équipe concernée.",
+      "Utiliser correctement les équipements afin d’éviter les dommages et les arrêts non planifiés.",
+      "Respecter les procédures du site, les normes environnementales et les consignes de gestion des déchets et polluants.",
+      "Signaler rapidement tout incident environnemental ou de sécurité et appliquer les règles HSE de MUMI et de Glencore."
+    ],
+    "conditions": [
+      "Répartition des 45 postes : 18 opérateurs de bulldozer ; 5 opérateurs de niveleuse ; 2 opérateurs de chargeuse ; 4 opérateurs de compacteur ; 8 opérateurs de CAT 777 ; 2 opérateurs de camion-citerne de carburant ; 6 opérateurs de camion d’arrosage.",
+      "Niveau annoncé : travailleur hautement qualifié ; catégorie C5.",
+      "Brevet d’Aptitude Professionnelle (BAP) ou qualification équivalente en conduite d’engins lourds.",
+      "Permis de conduire valide avec les catégories requises pour les engins miniers concernés.",
+      "Au moins 3 ans d’expérience dans la conduite d’engins miniers lourds, en mine ou dans un environnement similaire.",
+      "Bonne connaissance de la sécurité minière, des procédures opérationnelles et HSE ; compréhension de base du fonctionnement et de la maintenance des équipements.",
+      "Bonne communication en français ; l’anglais constitue un atout."
+    ],
+    "profilDetail": "L’annonce regroupe plusieurs types d’engins, mais les permis et expériences doivent correspondre à l’équipement pour lequel vous postulez. Une expérience sur bulldozer, niveleuse, chargeuse, compacteur ou camion CAT 777 ne doit pas être présentée comme interchangeable sans justification. Pour les engins spécialisés, indiquez précisément le modèle conduit et la durée d’expérience.",
+    "documents": [
+      "Copie de la carte d’identité.",
+      "Lettre de motivation.",
+      "CV en français.",
+      "CV en anglais.",
+      "Copie de la carte ONEM."
+    ],
+    "preparation": "Indiquez dans le CV les engins exacts que vous avez conduits, leurs modèles, les sites ou environnements de travail et la durée d’expérience. Vérifiez que votre permis national est valide et couvre les catégories requises. Préparez les deux versions du CV (français et anglais) ainsi que les pièces demandées.",
+    "etapes": [
+      "Ouvrir le portail Carrières Glencore : https://careers.glencorecopper.com/Copper/.",
+      "Accéder à l’espace candidat avec votre compte ; créez ou récupérez vos identifiants si nécessaire.",
+      "Rechercher l’avis MUMI n° 1727/MUMI/2026 et sélectionner l’opportunité correspondant au type d’engin que vous maîtrisez.",
+      "Téléverser la carte d’identité, la lettre de motivation, les CV en français et en anglais et la carte ONEM.",
+      "Si la candidature en ligne ne peut pas être soumise, déposer le dossier complet à l’adresse physique indiquée dans la fiche, de 08h00 à 16h00."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.glencorecopper.com/Copper/",
+    "urlCandidature": "https://careers.glencorecopper.com/Copper/",
+    "sourceUrl": "/MUMI%20LES%20OPERATEURS%20POLYVALENTS_0001.pdf",
+    "instructions": "Avis de recrutement interne/externe n° 1727/MUMI/2026. Les candidatures féminines sont fortement encouragées. L’entreprise précise qu’aucun frais n’est demandé à aucune étape. Les candidats non contactés deux semaines après la clôture doivent se considérer comme non sélectionnés.",
+    "vigilance": "L’avis mentionne explicitement des fausses offres utilisant le nom et le logo de MUMI pour demander de l’argent. MUMI ne demande jamais de frais de recrutement. N’envoyez pas d’argent à un intermédiaire.",
+    "adresseDepot": "Bureau MUMI, n° 57, avenue Lusanga, quartier Biashara, commune de Dilala, ville de Kolwezi, province du Lualaba. Dépôt annoncé de 08h00 à 16h00.",
+    "documentPDF": {
+      "nom": "MUMI LES OPERATEURS POLYVALENTS_0001.pdf",
+      "url": "/MUMI%20LES%20OPERATEURS%20POLYVALENTS_0001.pdf"
+    }
+  },
+  {
+    "titre": "Opérateur d’excavateur",
+    "organisme": "Mutanda Mining SARL (MUMI)",
+    "ville": "Kolwezi",
+    "type": "Emploi",
+    "secteur": "Conduite d’excavatrice minière",
+    "limite": "2027-01-06",
+    "nombrePostes": 13,
+    "contrat": "Contrat à durée déterminée — durée non précisée dans l’avis",
+    "accroche": "13 postes d’opérateurs d’excavateurs. Au moins 3 ans d’expérience en mine à ciel ouvert ou grands travaux, et expérience sur excavatrices de grande capacité fortement souhaitée.",
+    "description": "Sous la supervision de la production minière, les opérateurs d’excavateurs assurent l’utilisation sûre et efficace des excavatrices hydrauliques pour soutenir les opérations minières à ciel ouvert, charger les camions et préserver les équipements.",
+    "missions": [
+      "Utiliser les excavatrices hydrauliques pour les travaux d’excavation, la préparation du terrain et la mise en forme des talus.",
+      "Charger les camions de transport en minerai ou en stériles conformément aux plans de production.",
+      "Maintenir des cycles de chargement efficaces et contribuer à l’atteinte des objectifs de production.",
+      "Respecter la séparation entre minerai et stériles selon les consignes de teneur et de planification.",
+      "Surveiller les conditions de chargement, signaler les anomalies du terrain et assurer les interactions sécurisées avec les camions.",
+      "Effectuer des inspections régulières et signaler les fuites de carburant, d’huile ou de fluide hydraulique.",
+      "Respecter les zones de ravitaillement désignées et les procédures environnementales."
+    ],
+    "conditions": [
+      "13 postes vacants ; niveau du poste : Agent de maîtrise ; catégorie C6E1.",
+      "Diplôme d’État ou qualification équivalente.",
+      "Certification ou attestation de compétence en conduite d’engins lourds.",
+      "Permis de conduire national valide.",
+      "Au moins 3 ans d’expérience avérée sur excavatrices hydrauliques en mine à ciel ouvert ou sur des travaux de terrassement à grande échelle.",
+      "Une expérience sur des équipements de grande capacité tels que CAT 6030 ou CAT 6015 est fortement souhaitée.",
+      "Expérience confirmée dans le chargement de camions en environnement minier de production.",
+      "Connaissance des procédures de sécurité minière, des communications radio, des systèmes de gestion de flotte et des consignes HSE."
+    ],
+    "profilDetail": "L’annonce recherche un opérateur expérimenté d’excavatrice, et non un conducteur d’engins généraliste sans pratique de cette machine. L’expérience sur CAT 6030 ou CAT 6015 est un avantage fortement souhaité. Les permis, certificats et périodes d’expérience doivent être cohérents avec les déclarations du CV.",
+    "documents": [
+      "Copie de la carte d’identité.",
+      "Lettre de motivation.",
+      "CV en français.",
+      "CV en anglais.",
+      "Copie de la carte ONEM."
+    ],
+    "preparation": "Précisez les modèles d’excavatrices que vous avez réellement conduits, les années d’expérience, le type de mine ou de chantier, les volumes ou cycles de production suivis et votre expérience de chargement des camions. Joignez les preuves de formation ou certifications disponibles et assurez-vous que votre permis est valide.",
+    "etapes": [
+      "Ouvrir le portail Carrières Glencore : https://careers.glencorecopper.com/Copper/.",
+      "Accéder à votre espace candidat ou créer/récupérer vos identifiants.",
+      "Rechercher l’avis MUMI n° 1727/MUMI/2026 et choisir le poste d’Opérateur d’excavateurs.",
+      "Téléverser la copie de la carte d’identité, la lettre de motivation, les CV en français et en anglais et la carte ONEM.",
+      "En cas d’impossibilité de soumission en ligne, déposer le dossier complet au bureau MUMI de l’avenue Lusanga, de 08h00 à 16h00."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.glencorecopper.com/Copper/",
+    "urlCandidature": "https://careers.glencorecopper.com/Copper/",
+    "sourceUrl": "/MUMI%20OPERATEUR%20D'EXCAVATEURS_0001.pdf",
+    "instructions": "Avis de recrutement interne/externe n° 1727/MUMI/2026. Les candidatures féminines sont fortement encouragées. Aucun frais n’est demandé à aucune étape du recrutement. Les candidats non contactés deux semaines après la clôture doivent se considérer comme non sélectionnés.",
+    "vigilance": "MUMI signale que des personnes non autorisées utilisent son nom et son logo pour demander de l’argent. Ne payez aucun frais de dossier, d’entretien, de test ou de recrutement.",
+    "adresseDepot": "Bureau MUMI, n° 57, avenue Lusanga, quartier Biashara, commune de Dilala, ville de Kolwezi, province du Lualaba. Dépôt annoncé de 08h00 à 16h00.",
+    "documentPDF": {
+      "nom": "MUMI OPERATEUR D'EXCAVATEURS_0001.pdf",
+      "url": "/MUMI%20OPERATEUR%20D'EXCAVATEURS_0001.pdf"
+    }
   }
+
 ];
