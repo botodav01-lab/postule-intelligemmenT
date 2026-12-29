@@ -2403,8 +2403,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://humanitairehub.com/emploi/responsable-logistique/",
-    "urlCandidature": "https://humanitairehub.com/emploi/responsable-logistique/",
+    "url": "https://wd3.myworkdaysite.com/fr-FR/recruiting/wfp/job_openings/details/Logistics-Officer_JR129648",
+    "urlCandidature": "https://wd3.myworkdaysite.com/fr-FR/recruiting/wfp/job_openings/details/Logistics-Officer_JR129648",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-logistique/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
     "contrat": "Consultant international – niveau I, 11 mois renouvelables selon budget"
@@ -2446,8 +2446,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://theirc.wd1.myworkdayjobs.com/External/job/Beni-DRC/Superviseur-e-Nutrition_R0000000",
-    "urlCandidature": "https://humanitairehub.com/emploi/superviseure-nutrition/",
+    "url": "https://theirc.wd1.myworkdayjobs.com/fr-FR/External_Careers/details/SUPERVISEUR-E--NUTRITION_JR00006646",
+    "urlCandidature": "https://theirc.wd1.myworkdayjobs.com/fr-FR/External_Careers/details/SUPERVISEUR-E--NUTRITION_JR00006646",
     "sourceUrl": "https://humanitairehub.com/emploi/superviseure-nutrition/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
   },
@@ -2962,8 +2962,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
-    "urlCandidature": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
+    "url": "https://careers.un.org/jobSearchDescription/291090?language=fr",
+    "urlCandidature": "https://careers.un.org/jobSearchDescription/291090?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
   },
@@ -3034,8 +3034,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
-    "urlCandidature": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
+    "url": "https://careers.un.org/jobSearchDescription/291103?language=fr",
+    "urlCandidature": "https://careers.un.org/jobSearchDescription/291103?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
   },
@@ -3117,8 +3117,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
-    "urlCandidature": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
+    "url": "https://careers.un.org/jobSearchDescription/290839?language=fr",
+    "urlCandidature": "https://careers.un.org/jobSearchDescription/290839?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
     "nombrePostes": 3
@@ -3159,8 +3159,8 @@ const OFFRES = [
       "Prévoir le cours d’orientation Medair (ROC) dans le processus."
     ],
     "modeCandidature": "lien",
-    "url": "https://www.medair.org/jobs/project-coordinator-dr-congo",
-    "urlCandidature": "https://www.medair.org/jobs/project-coordinator-dr-congo",
+    "url": "https://www.medair.org/jobs/project-coordinator---bunia",
+    "urlCandidature": "https://www.medair.org/jobs/project-coordinator---bunia",
     "sourceUrl": "https://humanitairehub.com/emploi/coordinateurtrice-de-projet/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
     "contrat": "Temps plein – contrat de 2 ans"
@@ -3200,7 +3200,7 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://apply.workable.com/medecins-du-monde/j/XXXX/",
+    "url": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
     "urlCandidature": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
     "sourceUrl": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
@@ -3242,51 +3242,11 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://career5.successfactors.eu/",
-    "urlCandidature": "https://humanitairehub.com/emploi/business-developer-et-gestionnaire-des-subventions/",
+    "url": "https://career5.successfactors.eu/sfcareer/jobreqcareer?company=WelthungerP&jobId=14892",
+    "urlCandidature": "https://career5.successfactors.eu/sfcareer/jobreqcareer?company=WelthungerP&jobId=14892",
     "sourceUrl": "https://humanitairehub.com/emploi/business-developer-et-gestionnaire-des-subventions/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
     "contrat": "Contrat initial de 12 mois, perspectives de prolongation"
-  },
-  {
-    "titre": "Directeur(trice) pays RDC",
-    "organisme": "Oxfam",
-    "ville": "Kinshasa",
-    "type": "Emploi",
-    "secteur": "Direction pays / management",
-    "limite": "2027-01-13",
-    "accroche": "Direction stratégique du programme Oxfam en RDC et représentation de l’organisation au niveau national.",
-    "description": "Le/la directeur(trice) pays pilote le programme d’Oxfam en RDC, associant réponse humanitaire, développement et plaidoyer, et représente l’organisation auprès des autorités, bailleurs, partenaires, médias et ONG.",
-    "missions": [
-      "Assurer le pilotage stratégique du programme pays.",
-      "Représenter Oxfam auprès du gouvernement, bailleurs, partenaires, secteur privé, médias et ONG.",
-      "Diriger les équipes et les relations extérieures.",
-      "Contribuer à la mobilisation des ressources et à la mise en œuvre de la stratégie pays."
-    ],
-    "conditions": [
-      "Expérience solide de direction dans le développement, l’humanitaire et les relations extérieures.",
-      "Leadership stratégique, capacité d’influence et de mobilisation de financements.",
-      "Anglais et français courants indispensables.",
-      "Disponibilité pour des déplacements sur les sites éloignés, jusqu’à 30 % du temps."
-    ],
-    "profilDetail": "Le profil exact est détaillé dans l’annonce originale. N’indiquez dans votre CV que des qualifications et expériences vérifiables.",
-    "documents": [
-      "CV à jour.",
-      "Lettre de motivation."
-    ],
-    "preparation": "Démontrez votre expérience de direction pays/programmes, de représentation institutionnelle, de collecte de fonds et de pilotage d’équipes et budgets.",
-    "etapes": [
-      "Ouvrir l’annonce source et lire toutes les conditions.",
-      "Préparer les documents exigés dans l’avis.",
-      "Soumettre la candidature via le canal officiel indiqué.",
-      "Conserver une copie du dossier et la confirmation d’envoi."
-    ],
-    "modeCandidature": "lien",
-    "url": "https://oxfam.current-vacancies.com/",
-    "urlCandidature": "https://humanitairehub.com/emploi/directeurtrice-pays-rdc/",
-    "sourceUrl": "https://humanitairehub.com/emploi/directeurtrice-pays-rdc/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat de 2 ans renouvelable"
   },
   {
     "titre": "Travailleur horaire – Technicien Shelter",
@@ -3322,8 +3282,8 @@ const OFFRES = [
       "Conserver une copie du dossier et la confirmation d’envoi."
     ],
     "modeCandidature": "lien",
-    "url": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
-    "urlCandidature": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
+    "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24622",
+    "urlCandidature": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24622",
     "sourceUrl": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
   },
