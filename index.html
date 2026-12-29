@@ -188,8 +188,16 @@ function openDetail(x){
  else if(method==='physique')contact=x.adresseDepot?'Dépôt physique : '+x.adresseDepot:'Adresse de dépôt non renseignée.';
  else contact='La candidature se fait via le lien officiel indiqué ci-dessous, si celui-ci est bien le lien de candidature.';
  if(x.emailCc)contact+='\nCopie (Cc) : '+x.emailCc;
+ if(x.adresseDepot&&method!=='physique')contact+='\nOption de dépôt physique : '+x.adresseDepot;
  addSection('8. Modalité et coordonnées de candidature',contact+(x.objetEmail?'\nObjet conseillé de l’e-mail : '+x.objetEmail:'')+(x.instructions?'\nConsignes du recruteur : '+x.instructions:''));
  if(x.vigilance)addSection('Point de vigilance',x.vigilance);
+ if(x.documentPDF&&x.documentPDF.url){
+  const section=document.createElement('section');section.className='detail-section';section.append(textNode('h3','9. Avis officiel : lecture et téléchargement'));
+  section.append(textNode('p','Consultez le document original de recrutement pour vérifier les informations et conserver une copie de l’annonce.'));
+  const view=makeLink('Lire l’avis officiel en ligne (PDF)',x.documentPDF.url,'source');if(view)section.append(view);
+  const download=makeLink('Télécharger l’avis officiel (PDF)',x.documentPDF.url,'apply');if(download){download.target='_self';download.download=x.documentPDF.nom||'avis-officiel.pdf';section.append(download);}
+  $('detail-body').append(section);
+ }
  const actions=$('detail-actions');actions.replaceChildren();
  let applyUrl=x.urlCandidature||x.url||'';
  let label='Accéder au site officiel / à l’annonce';
