@@ -2325,7 +2325,7 @@ const OFFRES = [
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
   },
   {
-    "titre": "Coordonnateur(trice) de la gestion des awards et de la conformité des donateurs",
+    "titre": "Coordonnateur(trice) de la gestion des subventions (Awards) et de la conformité des donateurs",
     "organisme": "Save the Children",
     "ville": "Kinshasa",
     "type": "Emploi",
