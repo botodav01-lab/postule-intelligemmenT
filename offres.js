@@ -2322,7 +2322,8 @@ const OFFRES = [
     "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/17651",
     "urlCandidature": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/17651",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-principal-de-la-protection-de-lenfance/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "responsable-principal-e-de-la-protection-de-l-enfance"
   },
   {
     "titre": "Coordonnateur(trice) de la gestion des subventions (Awards) et de la conformité des donateurs",
@@ -2363,7 +2364,8 @@ const OFFRES = [
     "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/18507",
     "urlCandidature": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/18507",
     "sourceUrl": "https://humanitairehub.com/emploi/coordonnateurtrice-de-la-gestion-des-prix-et-de-la-conformite-des-donateurs/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "coordonnateur-trice-de-la-gestion-des-subventions-awards-et-de-la-conformite-des-donateurs"
   },
   {
     "titre": "Responsable logistique",
@@ -2407,7 +2409,8 @@ const OFFRES = [
     "urlCandidature": "https://wd3.myworkdaysite.com/fr-FR/recruiting/wfp/job_openings/details/Logistics-Officer_JR129648",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-logistique/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Consultant international – niveau I, 11 mois renouvelables selon budget"
+    "contrat": "Consultant international – niveau I, 11 mois renouvelables selon budget",
+    "slug": "responsable-logistique"
   },
   {
     "titre": "Superviseur(e) Nutrition",
@@ -2449,7 +2452,8 @@ const OFFRES = [
     "url": "https://theirc.wd1.myworkdayjobs.com/fr-FR/External_Careers/details/SUPERVISEUR-E--NUTRITION_JR00006646",
     "urlCandidature": "https://theirc.wd1.myworkdayjobs.com/fr-FR/External_Careers/details/SUPERVISEUR-E--NUTRITION_JR00006646",
     "sourceUrl": "https://humanitairehub.com/emploi/superviseure-nutrition/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "superviseur-e-nutrition"
   },
   {
     "titre": "Spécialiste programmes – suivi budgétaire, conformité et livrables",
@@ -2492,7 +2496,8 @@ const OFFRES = [
     "url": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
     "urlCandidature": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
     "sourceUrl": "https://humanitairehub.com/emploi/specialiste-programmes-suivi-budgetaire-conformite-et-livrables/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "specialiste-programmes-suivi-budgetaire-conformite-et-livrables"
   },
   {
     "titre": "Consultant(e) international(e) – DAO pour la sélection d’une firme de gestion des ressources humaines",
@@ -2536,7 +2541,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Consultance_1.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=19979"
-    }
+    },
+    "slug": "consultant-e-international-e-dao-pour-la-selection-d-une-firme-de-gestion-des-ressources-humaines"
   },
   {
     "titre": "Consultant(e) international(e) – DAO pour les sauvegardes environnementales et sociales du RGPH2",
@@ -2580,7 +2586,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Sauvegardes_ES_International.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=19980"
-    }
+    },
+    "slug": "consultant-e-international-e-dao-pour-les-sauvegardes-environnementales-et-sociales-du-rgph2"
   },
   {
     "titre": "Consultant(e) international(e) – DAO informatique pour l’infogérance et les tablettes du RGPH2",
@@ -2624,7 +2631,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Tablettes_IT_International.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=19981"
-    }
+    },
+    "slug": "consultant-e-international-e-dao-informatique-pour-l-infogerance-et-les-tablettes-du-rgph2"
   },
   {
     "titre": "Consultant(e) international(e) – DAO pour le renforcement des capacités de l’INS",
@@ -2668,7 +2676,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Renforcement_INS_International.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=19982"
-    }
+    },
+    "slug": "consultant-e-international-e-dao-pour-le-renforcement-des-capacites-de-l-ins"
   },
   {
     "titre": "Consultant(e) international(e) – DAO logistique et passation des marchés du RGPH2",
@@ -2712,7 +2721,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Logistique_International.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=19983"
-    }
+    },
+    "slug": "consultant-e-international-e-dao-logistique-et-passation-des-marches-du-rgph2"
   },
   {
     "titre": "Consultant(e) national(e) – DAO informatique pour l’infogérance et les tablettes du RGPH",
@@ -2756,7 +2766,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Tablettes_IT_National.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=20006"
-    }
+    },
+    "slug": "consultant-e-national-e-dao-informatique-pour-l-infogerance-et-les-tablettes-du-rgph"
   },
   {
     "titre": "Consultant(e) national(e) – DAO pour le renforcement des capacités de l’INS",
@@ -2800,7 +2811,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Renforcement_INS_National.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=20007"
-    }
+    },
+    "slug": "consultant-e-national-e-dao-pour-le-renforcement-des-capacites-de-l-ins"
   },
   {
     "titre": "Consultant(e) national(e) – DAO pour les sauvegardes environnementales et sociales du RGPH2",
@@ -2844,7 +2856,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Sauvegardes_ES_National.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=20008"
-    }
+    },
+    "slug": "consultant-e-national-e-dao-pour-les-sauvegardes-environnementales-et-sociales-du-rgph2"
   },
   {
     "titre": "Consultant(e) national(e) – DAO logistique et passation des marchés du RGPH2",
@@ -2888,7 +2901,8 @@ const OFFRES = [
     "documentPDF": {
       "nom": "UNFPA_Logistique_National.pdf",
       "url": "https://humanitairehub.com/?hh_offre_pdf=20009"
-    }
+    },
+    "slug": "consultant-e-national-e-dao-logistique-et-passation-des-marches-du-rgph2"
   },
   {
     "titre": "Consultant(e) national(e) – DAO pour la sélection d’une firme de gestion des ressources humaines",
@@ -2928,7 +2942,8 @@ const OFFRES = [
     "urlCandidature": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et-paie/",
     "sourceUrl": "https://humanitairehub.com/emploi/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la-selection-dune-firme-de-gestion-des-ressources-humaines-recrutement-suivi-des-presences-et-paie/",
     "instructions": "Les dix missions UNFPA sont distinctes. Ne réutilisez pas automatiquement le même dossier : adaptez-le au ToR précis de la spécialité et au statut national/international.",
-    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA"
+    "contrat": "Consultance – termes de référence et livrables précisés dans l’avis UNFPA",
+    "slug": "consultant-e-national-e-dao-pour-la-selection-d-une-firme-de-gestion-des-ressources-humaines"
   },
   {
     "titre": "Assistant(e) chargé(e) des réclamations (G-5)",
@@ -2965,7 +2980,8 @@ const OFFRES = [
     "url": "https://careers.un.org/jobSearchDescription/291090?language=fr",
     "urlCandidature": "https://careers.un.org/jobSearchDescription/291090?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-chargee-des-reclamations-g-5/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "assistant-e-charge-e-des-reclamations-g-5"
   },
   {
     "titre": "Conducteur",
@@ -3002,7 +3018,8 @@ const OFFRES = [
     "url": "https://humanitairehub.com/emploi/conducteur-8/",
     "urlCandidature": "https://humanitairehub.com/emploi/conducteur-8/",
     "sourceUrl": "https://humanitairehub.com/emploi/conducteur-8/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "conducteur"
   },
   {
     "titre": "Assistant(e) de gestion des biens (G-5)",
@@ -3037,7 +3054,8 @@ const OFFRES = [
     "url": "https://careers.un.org/jobSearchDescription/291103?language=fr",
     "urlCandidature": "https://careers.un.org/jobSearchDescription/291103?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-de-gestion-des-biens-g-5/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "assistant-e-de-gestion-des-biens-g-5"
   },
   {
     "titre": "Comptable",
@@ -3083,7 +3101,8 @@ const OFFRES = [
     "instructions": "La date limite est fixée au 11 janvier 2027 à 12 h, heure de Kinshasa.",
     "contrat": "CDD",
     "email": "mkn.recrut@memisa-rdc.org",
-    "objetEmail": "Candidature – Comptable"
+    "objetEmail": "Candidature – Comptable",
+    "slug": "comptable"
   },
   {
     "titre": "Assistant(e) télévision/vidéo (G-6) – 3 postes",
@@ -3121,7 +3140,8 @@ const OFFRES = [
     "urlCandidature": "https://careers.un.org/jobSearchDescription/290839?language=fr",
     "sourceUrl": "https://humanitairehub.com/emploi/assistante-television-video-g-6-3-postes/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "nombrePostes": 3
+    "nombrePostes": 3,
+    "slug": "assistant-e-television-video-g-6-3-postes"
   },
   {
     "titre": "Coordinateur(trice) de projet",
@@ -3163,7 +3183,8 @@ const OFFRES = [
     "urlCandidature": "https://www.medair.org/jobs/project-coordinator---bunia",
     "sourceUrl": "https://humanitairehub.com/emploi/coordinateurtrice-de-projet/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Temps plein – contrat de 2 ans"
+    "contrat": "Temps plein – contrat de 2 ans",
+    "slug": "coordinateur-trice-de-projet"
   },
   {
     "titre": "Adjoint(e) au coordinateur général en charge des programmes",
@@ -3204,7 +3225,8 @@ const OFFRES = [
     "urlCandidature": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
     "sourceUrl": "https://humanitairehub.com/emploi/adjoint-au-coordinateur-general-en-charge-des-programmes-f-h/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "CDD de 12 mois"
+    "contrat": "CDD de 12 mois",
+    "slug": "adjoint-e-au-coordinateur-general-en-charge-des-programmes"
   },
   {
     "titre": "Business Developer et gestionnaire des subventions",
@@ -3246,7 +3268,8 @@ const OFFRES = [
     "urlCandidature": "https://career5.successfactors.eu/sfcareer/jobreqcareer?company=WelthungerP&jobId=14892",
     "sourceUrl": "https://humanitairehub.com/emploi/business-developer-et-gestionnaire-des-subventions/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat initial de 12 mois, perspectives de prolongation"
+    "contrat": "Contrat initial de 12 mois, perspectives de prolongation",
+    "slug": "business-developer-et-gestionnaire-des-subventions"
   },
   {
     "titre": "Travailleur horaire – Technicien Shelter",
@@ -3285,7 +3308,8 @@ const OFFRES = [
     "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24622",
     "urlCandidature": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24622",
     "sourceUrl": "https://humanitairehub.com/emploi/travailleur-horaire-technicien-shelter/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "travailleur-horaire-technicien-shelter"
   },
   {
     "titre": "Chef(fe) de projet santé – Bunia",
@@ -3322,7 +3346,8 @@ const OFFRES = [
     "urlCandidature": "https://www.medair.org/jobs/health-project-manager-bunia",
     "sourceUrl": "https://humanitairehub.com/emploi/cheffe-de-projet-sante-bunia-health-project-manager/",
     "instructions": "Vérifier immédiatement que l’offre est toujours ouverte sur le portail Medair, compte tenu de l’échéance du 30 décembre 2026.",
-    "contrat": "Temps plein – contrat de 24 mois"
+    "contrat": "Temps plein – contrat de 24 mois",
+    "slug": "chef-fe-de-projet-sante-bunia"
   },
   {
     "titre": "Directeur(trice) pays pour la RD Congo (Country Director)",
@@ -3365,7 +3390,8 @@ const OFFRES = [
     "urlCandidature": "https://career.peopleinneed.net/?pos=956",
     "sourceUrl": "https://humanitairehub.com/emploi/directeurtrice-pays-pour-la-rd-congo-country-director/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat d’un an renouvelable – poste sans famille"
+    "contrat": "Contrat d’un an renouvelable – poste sans famille",
+    "slug": "directeur-trice-pays-pour-la-rd-congo-country-director"
   },
   {
     "titre": "Responsable des systèmes et des opérations pour la RD Congo",
@@ -3407,7 +3433,8 @@ const OFFRES = [
     "urlCandidature": "https://career.peopleinneed.net/?pos=957",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-des-systemes-et-des-operations-pour-la-rd-congo/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat de 12 mois avec possibilité de prolongation"
+    "contrat": "Contrat de 12 mois avec possibilité de prolongation",
+    "slug": "responsable-des-systemes-et-des-operations-pour-la-rd-congo"
   },
   {
     "titre": "Directeur pays",
@@ -3449,7 +3476,8 @@ const OFFRES = [
     "urlCandidature": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/21586",
     "sourceUrl": "https://humanitairehub.com/emploi/directeur-pays-3/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "24 mois, possibilité de prolongation – grade 12"
+    "contrat": "24 mois, possibilité de prolongation – grade 12",
+    "slug": "directeur-pays"
   },
   {
     "titre": "Infirmier(ère) Superviseur(e) – 7 postes",
@@ -3493,7 +3521,8 @@ const OFFRES = [
     "nombrePostes": 7,
     "contrat": "CDD",
     "email": "rdc@medecinsdumonde.be",
-    "objetEmail": "Candidature – Infirmier(ère) Superviseur(e)"
+    "objetEmail": "Candidature – Infirmier(ère) Superviseur(e)",
+    "slug": "infirmier-ere-superviseur-e-7-postes"
   },
   {
     "titre": "Responsable des systèmes d’information (P-3)",
@@ -3534,7 +3563,8 @@ const OFFRES = [
     "url": "https://careers.un.org/jobSearchDescription/288163?language=en",
     "urlCandidature": "https://careers.un.org/jobSearchDescription/288163?language=en",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-des-systemes-dinformation-p-3-2/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "responsable-des-systemes-d-information-p-3"
   },
   {
     "titre": "Coordinateur de Projet – Ebola",
@@ -3576,7 +3606,8 @@ const OFFRES = [
     "urlCandidature": "https://alliance.alima.ngo/web/login?redirect=/odoo/recruitment/589/action-547?",
     "sourceUrl": "https://humanitairehub.com/emploi/coordinateur-de-projet-ebola-h-f/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "CDD de droit français de 3 mois prolongeable"
+    "contrat": "CDD de droit français de 3 mois prolongeable",
+    "slug": "coordinateur-de-projet-ebola"
   },
   {
     "titre": "Gestionnaire de projet MHPSS d’urgence – Réponse à Ebola",
@@ -3618,7 +3649,8 @@ const OFFRES = [
     "urlCandidature": "https://www.medair.org/jobs/emergency-mhpss-project-manager---ebola-response",
     "sourceUrl": "https://humanitairehub.com/emploi/gestionnaire-de-projet-mhpss-durgence-reponse-a-ebola/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat initial d’un an – début prévu le 1er mars 2027"
+    "contrat": "Contrat initial d’un an – début prévu le 1er mars 2027",
+    "slug": "gestionnaire-de-projet-mhpss-d-urgence-reponse-a-ebola"
   },
   {
     "titre": "Assistant(e) sécurité et accès humanitaire",
@@ -3660,7 +3692,8 @@ const OFFRES = [
     "urlCandidature": "https://drc.ngo/jobs/job/?id=177440",
     "sourceUrl": "https://humanitairehub.com/emploi/assistant-e-securite-et-acces-humanitaire/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "CDD de 6 mois renouvelable selon financement et performance – statut local"
+    "contrat": "CDD de 6 mois renouvelable selon financement et performance – statut local",
+    "slug": "assistant-e-securite-et-acces-humanitaire"
   },
   {
     "titre": "Chargé(e) des affaires humanitaires – Accès humanitaire",
@@ -3700,7 +3733,8 @@ const OFFRES = [
     "urlCandidature": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Beni-Congo-The-Dem-RepOf/Humanitarian-Access-Officer_JR129406-2",
     "sourceUrl": "https://humanitairehub.com/emploi/chargee-des-affaires-humanitaires-acces-humanitaire/",
     "instructions": "Date limite affichée : 31 décembre 2026 à 23 h 59, heure de Kinshasa.",
-    "contrat": "CDD de 12 mois – niveau NOB"
+    "contrat": "CDD de 12 mois – niveau NOB",
+    "slug": "charge-e-des-affaires-humanitaires-acces-humanitaire"
   },
   {
     "titre": "People & Culture Officer (Responsable RH et culture)",
@@ -3740,7 +3774,8 @@ const OFFRES = [
     "sourceUrl": "https://humanitairehub.com/emploi/people-culture-officer-responsable-des-ressources-humaines-et-de-la-culture/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
     "contrat": "Contrat à durée déterminée",
-    "nombrePostes": 1
+    "nombrePostes": 1,
+    "slug": "people-culture-officer-responsable-rh-et-culture"
   },
   {
     "titre": "Responsable de l’information publique (NOC)",
@@ -3777,7 +3812,8 @@ const OFFRES = [
     "url": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290578&UNAction=Apply&languageCd=FRA",
     "urlCandidature": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290578&UNAction=Apply&languageCd=FRA",
     "sourceUrl": "https://humanitairehub.com/emploi/responsable-de-linformation-publique-noc/",
-    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire."
+    "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
+    "slug": "responsable-de-l-information-publique-noc"
   },
   {
     "titre": "Chargé(e) de mission – Plateforme d’assistance aux pays (CSP), Services aux entreprises",
@@ -3815,7 +3851,8 @@ const OFFRES = [
     "urlCandidature": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162633&jobTitle=Officer+Country+Support+Platform+CSP+Corporate+Service",
     "sourceUrl": "https://humanitairehub.com/emploi/chargee-de-mission-plateforme-dassistance-aux-pays-csp-services-aux-entreprises/",
     "instructions": "L’annonce originale et le portail du recruteur priment en cas de différence. Aucun paiement ne doit être versé à un intermédiaire.",
-    "contrat": "Contrat national – 12 mois"
+    "contrat": "Contrat national – 12 mois",
+    "slug": "charge-e-de-mission-plateforme-d-assistance-aux-pays-csp-services-aux-entreprises"
   },
   {
     "titre": "Coordinateur/trice RH – 2 ans en tandem, rotation 4 mois / 4 mois",
@@ -3857,6 +3894,7 @@ const OFFRES = [
     "urlCandidature": "https://careers.msf-applications.org/job-invite/10426/",
     "sourceUrl": "https://humanitairehub.com/emploi/coordinateur-trice-rh-2-ans-en-tandem-entierement-remunere-rotation-de-4-mois-4-4/",
     "instructions": "La date limite affichée est 6 janvier 2027 à 23 h 59 (heure d’Europe centrale).",
-    "contrat": "Poste en tandem de 2 ans, 4 mois de mission / 4 mois de repos, entièrement rémunéré"
+    "contrat": "Poste en tandem de 2 ans, 4 mois de mission / 4 mois de repos, entièrement rémunéré",
+    "slug": "coordinateur-trice-rh-2-ans-en-tandem-rotation-4-mois-4-mois"
   }
 ];
