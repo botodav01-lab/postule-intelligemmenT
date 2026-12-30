@@ -219,6 +219,12 @@ $('close').addEventListener('click',()=>$('detail').close());
 $('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close();});
 ['q','city','type'].forEach(id=>$(id).addEventListener('input',()=>{visibleLimit=12;render();}));
 render();
+// Ouvre directement la fiche demandée par un lien partagé : ?offre=identifiant
+const requestedOfferSlug = new URLSearchParams(window.location.search).get('offre');
+if(requestedOfferSlug){
+ const requestedOffer = OFFRES.find(x=>x.slug===requestedOfferSlug);
+ if(requestedOffer) openDetail(requestedOffer);
+}
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));}
 </script>
 </body>
