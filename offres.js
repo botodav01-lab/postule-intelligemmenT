@@ -3896,5 +3896,195 @@ const OFFRES = [
     "instructions": "La date limite affichée est 6 janvier 2027 à 23 h 59 (heure d’Europe centrale).",
     "contrat": "Poste en tandem de 2 ans, 4 mois de mission / 4 mois de repos, entièrement rémunéré",
     "slug": "coordinateur-trice-rh-2-ans-en-tandem-rotation-4-mois-4-mois"
+  },
+  {
+    "titre": "Représentant régional du plaidoyer (poste international basé à Bukavu)",
+    "organisme": "Médecins Sans Frontières (MSF-OCBA)",
+    "ville": "Bukavu – déplacements en RDC, RCA et Tchad",
+    "type": "Emploi",
+    "secteur": "Plaidoyer et affaires humanitaires",
+    "limite": "2027-01-04",
+    "limiteNote": "Clôture à 23 h 59 CET (heure d’Europe centrale).",
+    "contrat": "Contrat international à temps plein – 12 mois; début prévu fin janvier / début février 2027",
+    "accroche": "Poste international basé à Bukavu pour définir la stratégie régionale de plaidoyer MSF en RDC, RCA et Tchad. Minimum 2 ans d’expérience terrain avec MSF ou une organisation équivalente et expérience internationale exigés.",
+    "description": "Définir et mettre en œuvre une stratégie cohérente en matière d’affaires humanitaires et de plaidoyer pour MSF dans la région RDC, République centrafricaine et Tchad. Le poste appuie les opérations, analyse le contexte et développe les relations avec les acteurs humanitaires, institutionnels et de la société civile.",
+    "missions": [
+      "Définir et coordonner les stratégies d’affaires humanitaires, de témoignage et de plaidoyer pour les trois pays.",
+      "Identifier les enjeux médico-humanitaires prioritaires et proposer les messages, interlocuteurs et approches adaptés.",
+      "Produire des analyses politiques, humanitaires et opérationnelles aux niveaux projet, national et régional.",
+      "Développer et entretenir un réseau de contacts auprès des acteurs humanitaires, des Nations Unies, de la société civile, des institutions et des autorités.",
+      "Conseiller les chefs de mission et équipes de coordination sur les enjeux de contexte, d’accès humanitaire, de perception, de risques et de blocages opérationnels.",
+      "Préparer des notes de positionnement, de lobbying, des rapports de situation et des recommandations stratégiques."
+    ],
+    "conditions": [
+      "Diplôme universitaire en journalisme, communication, affaires humanitaires, sciences politiques ou domaine connexe.",
+      "Minimum 2 ans d’expérience professionnelle sur le terrain avec MSF ou une organisation équivalente dans des pays à revenu faible ou intermédiaire.",
+      "Expérience professionnelle préalable dans un contexte international obligatoire.",
+      "Excellente maîtrise écrite et orale du français et de l’anglais; les langues locales constituent un atout.",
+      "Compétences en vision stratégique, leadership, développement d’équipes, analyse contextuelle et représentation."
+    ],
+    "profilDetail": "Le poste est international et basé à Bukavu, mais couvre également la République centrafricaine et le Tchad. Il s’adresse à un profil confirmé capable d’analyser les contextes humanitaires, de dialoguer avec des acteurs institutionnels et de conseiller les opérations.",
+    "documents": [
+      "CV actualisé et détaillé.",
+      "Lettre de motivation ciblant le plaidoyer humanitaire régional.",
+      "Les références d’anciens employeurs seront demandées aux étapes finales; MSF précise que les adresses de référence doivent être professionnelles ou institutionnelles, et non des comptes personnels Gmail ou Yahoo."
+    ],
+    "preparation": "Dans le CV, mettez en évidence les terrains d’intervention, pays d’expérience, analyses contextuelles produites, actions de plaidoyer, relations avec les autorités/acteurs humanitaires, langues utilisées et équipes accompagnées. Appuyez chaque compétence par un exemple vérifiable.",
+    "etapes": [
+      "Ouvrir l’annonce officielle MSF et vérifier les critères.",
+      "Préparer le CV et la lettre de motivation.",
+      "Soumettre la candidature via le portail MSF avant le 4 janvier 2027 à 23 h 59 CET.",
+      "Préparer des références professionnelles institutionnelles pour les étapes ultérieures."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://careers.msf-applications.org/job/REPRESENTANT-REGIONAL-DU-PLAIDOYER-%28POSTE-INTERNATIONAL-BAS%C3%89E-%C3%80-BUKAVU%29/1371077557/",
+    "urlCandidature": "https://careers.msf-applications.org/job/REPRESENTANT-REGIONAL-DU-PLAIDOYER-%28POSTE-INTERNATIONAL-BAS%C3%89E-%C3%80-BUKAVU%29/1371077557/",
+    "sourceUrl": "https://careers.msf-applications.org/job/REPRESENTANT-REGIONAL-DU-PLAIDOYER-%28POSTE-INTERNATIONAL-BAS%C3%89E-%C3%80-BUKAVU%29/1371077557/",
+    "instructions": "Salaire annuel brut à partir de 43 500 € selon la politique de rémunération MSF (niveau 17 GGF). Contrat international de 12 mois à temps plein. Début prévu fin janvier / début février 2027.",
+    "vigilance": "La date limite indiquée par MSF est le 4 janvier 2027 à 23 h 59 CET, et non l’heure de Kinshasa. Le poste inclut des déplacements en RCA et au Tchad.",
+    "slug": "representant-regional-du-plaidoyer-poste-international-base-a-bukavu"
+  },
+  {
+    "titre": "Recrutement urgent WATSAN / EHA – 3 fonctions pour la riposte Ebola en RDC",
+    "organisme": "Médecins Sans Frontières (MSF)",
+    "ville": "RDC – projets de riposte Ebola (affectation selon les besoins)",
+    "type": "Recrutement urgent",
+    "secteur": "Eau, hygiène, assainissement et prévention des infections",
+    "limite": "",
+    "contrat": "Mission terrain urgente – disponibilité de 3 mois pour la riposte Ebola",
+    "accroche": "MSF recherche des professionnels WATSAN/EHA pour trois fonctions : Team Leader Projet, Manager CTE et Manager Activités externes. Déploiement immédiat et au cours de 2027.",
+    "description": "Dans le cadre de la riposte contre Ebola en RDC, MSF renforce ses équipes WATSAN/EHA pour la prévention et le contrôle des infections, la biosécurité et la santé environnementale. Trois fonctions sont citées sur la page officielle : WATSAN Team Leader Projet, WATSAN Manager CTE et WATSAN Manager Activités externes.",
+    "missions": [
+      "WATSAN Manager CTE : gérer l’eau, l’assainissement, l’hygiène, les déchets biomédicaux, le nettoyage, la décontamination, les circuits propres/contaminés et les procédures de biosécurité dans un centre de traitement Ebola.",
+      "WATSAN Manager Activités externes : coordonner les activités WATSAN et PCI dans les structures de santé hors CTE et au niveau communautaire, notamment la décontamination, les déchets infectieux, le dépistage, le triage et la préparation des structures.",
+      "WATSAN Team Leader Projet : coordonner techniquement et opérationnellement l’ensemble des activités WATSAN, superviser plusieurs managers et garantir les standards, la qualité, la biosécurité et la formation des équipes.",
+      "Contribuer à la protection des patients, du personnel soignant et des communautés par des environnements de soins sûrs."
+    ],
+    "conditions": [
+      "Formation technique pertinente : hydraulique, traitement de l’eau, gestion environnementale, hydrogéologie, assainissement, gestion des déchets, lutte anti-vectorielle ou contrôle infectieux.",
+      "Au moins 2 ans d’expérience professionnelle dans le domaine EHA.",
+      "Expérience significative en WATSAN humanitaire.",
+      "Expérience en structures de santé ou en réponse épidémique et en prévention/contrôle des infections (PCI).",
+      "Compétences de gestion d’équipe et supervision technique.",
+      "Français B1 minimum, B2 souhaité. Anglais B1 indiqué pour les programmes réguliers.",
+      "Expérience Ebola/Marburg, choléra, CTE/CTF, biosécurité ou zones à haut risque fortement appréciée."
+    ],
+    "profilDetail": "Les trois fonctions n’ont pas le même niveau de responsabilité : le Manager CTE travaille au sein d’un centre de traitement, le Manager Activités externes soutient les structures hors CTE et les communautés, tandis que le Team Leader coordonne les activités WATSAN de tout le projet.",
+    "documents": [
+      "La page métier MSF ne publie pas de liste exhaustive de pièces obligatoires.",
+      "Préparez un CV détaillé montrant la formation technique, les expériences WATSAN/EHA et les interventions en santé ou épidémie.",
+      "Préparez les diplômes, attestations d’emploi et justificatifs de formations techniques pertinents, si le formulaire les demande."
+    ],
+    "preparation": "Précisez les installations EHA supervisées, les équipes encadrées, les activités de traitement d’eau, d’assainissement, de gestion des déchets, de décontamination et les expériences PCI. N’affirmez une expérience Ebola, CTE ou biosécurité que si elle est réelle.",
+    "etapes": [
+      "Consulter la fiche métier EHA/WATSAN officielle de MSF.",
+      "Identifier laquelle des trois fonctions correspond à votre formation et expérience.",
+      "Cliquer sur « Déposer une candidature » sur la page MSF et suivre les instructions du formulaire.",
+      "Indiquer clairement votre disponibilité pour une mission de 3 mois et votre capacité de déploiement rapide."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-et-coordinateurice-eau-hygiene-et-assainissement-eha",
+    "urlCandidature": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-et-coordinateurice-eau-hygiene-et-assainissement-eha",
+    "sourceUrl": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-et-coordinateurice-eau-hygiene-et-assainissement-eha",
+    "instructions": "MSF annonce une disponibilité de 3 mois pour la riposte Ebola et des besoins immédiats et au cours de l’année 2027. Aucune date limite précise n’est affichée sur cette page métier.",
+    "vigilance": "Il s’agit d’un recrutement urgent par profil métier pour la riposte Ebola, pas d’une annonce avec nombre de postes ou date de clôture précisés. La candidature doit passer par le formulaire officiel MSF.",
+    "slug": "recrutement-urgent-watsan-eha-3-fonctions-pour-la-riposte-ebola-en-rdc"
+  },
+  {
+    "titre": "Responsable des activités de santé mentale – Psychologue / Psychiatre (riposte Ebola RDC)",
+    "organisme": "Médecins Sans Frontières (MSF)",
+    "ville": "RDC – projets de riposte Ebola (affectation selon les besoins)",
+    "type": "Recrutement urgent",
+    "secteur": "Santé mentale et soutien psychosocial (MHPSS)",
+    "limite": "",
+    "contrat": "Mission terrain MSF – mission Ebola d’environ 3 mois; le formulaire demande de sélectionner une disponibilité de 6 mois",
+    "accroche": "MSF recrute en urgence des responsables santé mentale pour ses projets médicaux face à Ebola en RDC. Master en psychologie, autorisation de pratique et expérience clinique récente requis.",
+    "description": "Le/la responsable des activités de santé mentale coordonne les soins psychologiques et psychiatriques, développe les activités de santé mentale et de soutien psychosocial et supervise l’équipe chargée de leur mise en œuvre. MSF signale que ces profils sont notamment recherchés pour ses projets de riposte Ebola en RDC.",
+    "missions": [
+      "Planifier et coordonner les activités de santé mentale et de soutien psychosocial auprès des patients.",
+      "Identifier les besoins avec les équipes médicales, les patients et les communautés puis adapter la stratégie MHPSS.",
+      "Cartographier les services existants et développer les mécanismes de collaboration et d’orientation.",
+      "Intégrer les activités MHPSS dans les services de santé sexuelle et génésique, pédiatrie, nutrition et autres services pertinents.",
+      "Veiller à l’application des protocoles MSF et à la qualité des prises en charge.",
+      "Recruter, former, accompagner et superviser l’équipe de santé mentale et les interprètes."
+    ],
+    "conditions": [
+      "Master ou équivalent en psychologie, avec formation pertinente en pratique clinique (psychologie clinique, conseil, psychothérapie, psychopathologie ou domaine connexe).",
+      "Autorisation de pratique valide et à jour.",
+      "Formation clinique comprenant des heures supervisées et une pratique en face-à-face, individuelle et de groupe.",
+      "Au moins 2 ans d’expérience professionnelle après le Master auprès d’adultes.",
+      "Expérience clinique récente : au moins 6 mois au cours des 24 derniers mois.",
+      "Expérience auprès de populations vulnérables en contexte interculturel.",
+      "Anglais obligatoire, niveau B1 minimum; français ou arabe littéraire apprécié.",
+      "Disponibilité générale indiquée : 6 mois."
+    ],
+    "profilDetail": "Cette fonction s’adresse à des psychologues cliniciens ou psychiatres dûment qualifiés et autorisés à pratiquer, avec une expérience clinique récente. Une expérience de supervision, formation et travail avec des populations vulnérables est importante.",
+    "documents": [
+      "La page métier ne donne pas une checklist exhaustive de pièces obligatoires.",
+      "Préparez un CV clinique détaillé.",
+      "Préparez votre diplôme de Master ou qualification équivalente, l’autorisation de pratique valide et les justificatifs d’expérience clinique.",
+      "Suivez la liste finale de pièces du formulaire MSF."
+    ],
+    "preparation": "Faites ressortir les pratiques cliniques individuelles et de groupe, les populations accompagnées, la formation clinique supervisée, les heures de supervision, les expériences récentes (24 derniers mois) et les équipes éventuellement encadrées.",
+    "etapes": [
+      "Ouvrir la fiche métier santé mentale sur le site officiel MSF.",
+      "Vérifier les qualifications cliniques et l’autorisation d’exercice.",
+      "Cliquer sur « Déposer une candidature » et remplir le formulaire.",
+      "Point important pour Ebola : MSF précise que la mission sur ce contexte est d’environ 3 mois, mais demande de sélectionner une disponibilité de 6 mois dans le formulaire."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-de-sante-mentale-psychologues-psychiatres",
+    "urlCandidature": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-de-sante-mentale-psychologues-psychiatres",
+    "sourceUrl": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-de-sante-mentale-psychologues-psychiatres",
+    "instructions": "La fiche officielle MSF mentionne une mise à jour octobre 2026 et précise explicitement la riposte Ebola en RDC. Pour cette mission, indiquer une disponibilité de 6 mois dans le formulaire même si l’affectation Ebola est d’environ 3 mois.",
+    "vigilance": "Aucune date limite précise n’est publiée. Ne pas confondre la disponibilité demandée dans le formulaire (6 mois) avec la durée prévue de la mission Ebola (environ 3 mois).",
+    "slug": "responsable-des-activites-de-sante-mentale-psychologue-psychiatre-riposte-ebola-rdc"
+  },
+  {
+    "titre": "Responsable des activités d’engagement communautaire et de promotion de la santé (riposte Ebola RDC)",
+    "organisme": "Médecins Sans Frontières (MSF)",
+    "ville": "RDC – projets de riposte Ebola (affectation selon les besoins)",
+    "type": "Recrutement urgent",
+    "secteur": "Engagement communautaire et promotion de la santé",
+    "limite": "",
+    "contrat": "Mission terrain MSF – disponibilité de 6 à 12 mois",
+    "accroche": "MSF recrute en urgence des responsables d’engagement communautaire et de promotion de la santé dans le cadre de ses projets Ebola en RDC. Master pertinent et 2 ans d’expérience requis.",
+    "description": "Le/la responsable EC/PS analyse les besoins, les comportements et les connaissances des communautés, puis conçoit et met en œuvre des stratégies d’engagement communautaire et de promotion de la santé intégrées aux activités médicales de MSF.",
+    "missions": [
+      "Analyser la situation, les populations cibles, les comportements de santé, les croyances, les besoins et les facteurs environnementaux.",
+      "Définir et actualiser la stratégie d’engagement communautaire et de promotion de la santé avec les populations locales.",
+      "Mettre en œuvre les activités et développer des outils de sensibilisation adaptés.",
+      "Suivre et évaluer les activités à l’aide d’indicateurs, d’outils de suivi et d’analyses de données.",
+      "Recruter, former, encadrer et évaluer le personnel impliqué.",
+      "Collaborer avec les équipes médicales, les partenaires et les acteurs communautaires."
+    ],
+    "conditions": [
+      "Master en sciences sociales (anthropologie ou sociologie), en santé publique avec orientation promotion de la santé, ou en santé communautaire.",
+      "Au moins 2 ans d’expérience professionnelle pertinente en engagement communautaire, promotion de la santé, éducation à la santé, prévention ou mobilisation communautaire.",
+      "Expérience sur des thèmes de santé comme VIH/sida, hépatites, tuberculose, nutrition, santé sexuelle et reproductive, maladies chroniques, épidémies ou violences sexuelles.",
+      "Expérience d’encadrement et de formation souhaitée.",
+      "Disponibilité de 6 à 12 mois.",
+      "Anglais niveau B1."
+    ],
+    "profilDetail": "Le profil combine analyse sociale et sanitaire, mobilisation communautaire et gestion des stratégies de promotion de la santé. La page MSF mentionne aussi l’expérience en méthodes qualitatives, contexte humanitaire, gestion des réseaux sociaux et conception graphique comme atouts.",
+    "documents": [
+      "La fiche métier officielle ne publie pas de liste exhaustive de documents obligatoires.",
+      "Préparez un CV mettant en évidence le Master, les expériences communautaires et sanitaires et les expériences de formation ou supervision.",
+      "Préparez les diplômes et attestations d’expérience pertinents si le formulaire les demande."
+    ],
+    "preparation": "Présentez des exemples de stratégies communautaires conçues, campagnes de sensibilisation, analyses qualitatives, collecte de données, indicateurs suivis et équipes formées. Distinguez clairement votre rôle personnel de celui de l’organisation.",
+    "etapes": [
+      "Consulter la fiche métier officielle MSF.",
+      "Vérifier le diplôme, les 2 ans d’expérience pertinente, les langues et la disponibilité demandée.",
+      "Cliquer sur « Déposer une candidature » et compléter le formulaire MSF.",
+      "Adapter le CV aux activités de promotion de la santé et d’engagement communautaire en contexte humanitaire."
+    ],
+    "modeCandidature": "lien",
+    "url": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-d-engagement-communautaire-et-de-promotion-de-la-sante",
+    "urlCandidature": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-d-engagement-communautaire-et-de-promotion-de-la-sante",
+    "sourceUrl": "https://www.msf.fr/agir/rejoindre-nos-equipes/decouvrir-nos-metiers/responsable-des-activites-d-engagement-communautaire-et-de-promotion-de-la-sante",
+    "instructions": "MSF confirme un recrutement urgent pour ses projets Ebola en RDC. Disponibilité indiquée : 6 à 12 mois. Aucune date limite précise ni nombre de postes n’est affiché sur la fiche métier.",
+    "vigilance": "Il s’agit d’un recrutement urgent par profil métier, pas d’une annonce individuelle avec nombre de postes ou date de clôture publiés.",
+    "slug": "responsable-des-activites-d-engagement-communautaire-et-de-promotion-de-la-sante-riposte-ebola-rdc"
   }
 ];
